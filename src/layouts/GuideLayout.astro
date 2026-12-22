@@ -32,7 +32,7 @@ const num = (i: number) => String(i + 1).padStart(2, '0');
 
 <Layout title={fill(text.titleSuffix, { title })} description={description}>
   <main class="grid tab:grid-cols-[190px_minmax(0,1fr)] wide:grid-cols-[210px_minmax(0,1fr)_200px] gap-6 tab:gap-16 max-w-[1240px] mx-auto pt-24 tab:pt-36 pb-30 pl-[max(24px,env(safe-area-inset-left,0px))] pr-[max(24px,env(safe-area-inset-right,0px))]">
-    <aside class="tab:sticky tab:top-8 self-start" aria-label={text.label}>
+    <aside class="min-w-0 tab:sticky tab:top-8 self-start" aria-label={text.label}>
       <p class="mt-1.5 mb-[18px] font-semibold text-[11px] leading-none tracking-[0.12em] uppercase text-faint">{text.label}</p>
       <nav class="flex tab:block gap-2 overflow-x-auto tab:overflow-visible pb-1.5 tab:pb-0 [scrollbar-width:none]" id="gnav">
         <a class="block tab:flex flex-none tab:gap-3 tab:items-baseline px-3 py-[7px] tab:py-2 tab:pl-3.5 tab:pr-0 tab:-ml-3.5 rounded-full tab:rounded-none bg-raised tab:bg-transparent tab:border-l tab:border-line font-medium text-[13.5px] tab:text-[14.5px] leading-[normal] text-muted hover:text-ink aria-[current=page]:bg-ink aria-[current=page]:text-bg tab:aria-[current=page]:bg-transparent tab:aria-[current=page]:text-ink tab:aria-[current=page]:border-accent" href={localize('/guide', lang)} aria-current={current === undefined ? 'page' : undefined}><span class="hidden tab:inline-block w-4 font-mono text-[11px] text-faint"></span>{text.overview}</a>

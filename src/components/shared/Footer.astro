@@ -38,7 +38,7 @@ const cube = '<svg width="20" height="20" viewBox="0 0 512 508" fill="none" stro
       <p class="max-w-[52em]">{fill(text.foot.credits, { year: new Date().getFullYear() })}</p>
       <details class="group relative">
         <summary class="list-none [&::-webkit-details-marker]:hidden cursor-pointer inline-flex items-center gap-[5px] font-mono font-medium text-xs text-faint hover:text-ink group-open:text-ink" aria-label={`${text.language} : ${LANGUAGE_NAMES[lang]}`}>{LANGUAGE_NAMES[lang]} <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg></summary>
-        <div class="absolute right-0 bottom-[calc(100%+10px)] w-[200px] p-1.5 rounded-xl bg-surface shadow-[0_0_0_1px_var(--line-strong),inset_0_1px_0_var(--hi),0_30px_60px_-20px_var(--drop)]">{LANGUAGES.map((l) => <a class="block px-2.5 py-2 rounded-lg text-sm text-muted hover:bg-raised hover:text-ink aria-[current=true]:text-ink" href={localize(page, l)} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined}>{LANGUAGE_NAMES[l]}</a>)}</div>
+        <div class="absolute left-0 tab:left-auto tab:right-0 bottom-[calc(100%+10px)] w-[200px] p-1.5 rounded-xl bg-surface shadow-[0_0_0_1px_var(--line-strong),inset_0_1px_0_var(--hi),0_30px_60px_-20px_var(--drop)]">{LANGUAGES.map((l) => <a class="block px-2.5 py-2 rounded-lg text-sm text-muted hover:bg-raised hover:text-ink aria-[current=true]:text-ink" href={localize(page, l)} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined}>{LANGUAGE_NAMES[l]}</a>)}</div>
       </details>
     </div>
   </div>
