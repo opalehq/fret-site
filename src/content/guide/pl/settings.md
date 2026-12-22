@@ -1,10 +1,10 @@
 ---
 title: Ustawienia
-description: Wszystkie ustawienia Fret prostymi słowami. Wszystko działa od razu, bez restartu.
+description: Wszystkie ustawienia Fret prostymi słowami. Wszystko działa bez restartu.
 order: 8
 ---
 
-Ustawienia otwiera się kołem zębatym w prawym górnym rogu. Każda zmiana działa **od razu**, bez ponownego uruchamiania Fret.
+Ustawienia otwiera się kołem zębatym w prawym górnym rogu. Każda zmiana działa **bez ponownego uruchamiania Fret**. Jeśli sekcja ma przycisk zapisu, należy go kliknąć.
 
 ## Skrajnia
 
@@ -26,12 +26,27 @@ Tygodniowe przedziały, by zamknąć rampę, zmniejszyć skrajnię lub otworzyć
 
 Jak długo w pełni doręczona przesyłka zostaje na rampie, zanim trafi do [magazynu](/pl/guide/warehouse): 1 godzina, 6 godzin, 1 dzień (domyślnie), 3 dni, 7 dni albo **Nigdy**.
 
+**Zapominaj odłożone przesyłki**: po 30 dniach, 90 dniach, 1 roku albo **Nigdy** (domyślnie). Czyszczony jest tylko [rejestr](/pl/guide/warehouse), pliki zostają.
+
+## Alejki
+
+Nazwane foldery, których reguły sortują przesyłki. Kolejność ma znaczenie: wygrywa pierwsza pasująca alejka. Patrz [Magazyn](/pl/guide/warehouse#alejki). Na koniec należy kliknąć **Zapisz alejki**.
+
 ## Odbiór i rozpakowywanie
 
 - **Odbiór (Click'n'Load)**: przyjmowanie linków ze stron i rozszerzeń. Patrz [Wysyłanie z przeglądarki](/pl/guide/browser).
 - **Potwierdzaj odebrane przesyłki**: odebrane przesyłki czekają na rampie na Państwa zgodę. Domyślnie włączone i najlepiej tak zostawić.
 - **Automatyczne rozpakowywanie** i **Wyrzucaj kartony**: patrz [Rozpakowywanie](/pl/guide/unpacking).
 - **Zapisane hasła**: po jednym w wierszu, próbowane po haśle przesyłki.
+
+## Powiadomienia
+
+Jedna wiadomość na przesyłkę, gdy nic się już w niej nie rusza, łącznie z rozpakowywaniem: doręczona albo ile paczek się nie udało. Paczka wstrzymana ręcznie to nie błąd: wiadomość na nią czeka.
+
+- **ntfy**: należy zainstalować aplikację ntfy na telefonie, zasubskrybować temat i wpisać ten sam w polu **Temat**. Na publicznym serwerze każdy, kto zna temat, czyta wiadomości: najlepiej wybrać nazwę nie do odgadnięcia.
+- **Webhook**: adres, który otrzymuje wynik, dla własnych narzędzi.
+
+Po zapisaniu przycisk **Wyślij test** pozwala sprawdzić, czy wiadomość dociera.
 
 ## Wygląd
 
@@ -48,4 +63,4 @@ Te ustawienia dotyczą tylko **tej przeglądarki**:
 
 Tokeny pozwalają wierszowi poleceń i skryptom korzystać z Fret bez przeglądarki. Proszę nadać tokenowi nazwę, kliknąć **Utwórz**, a potem **Kopiuj**: token jest pokazywany **tylko raz**. **Unieważnij** go usuwa, a skrypty, które go używały, od razu tracą dostęp.
 
-<div class="more"><b>Więcej informacji</b><p>Dokumentacja techniczna (po angielsku), ze szczegółami i ustawieniami zaawansowanymi: <a href="https://opalehq.github.io/fret/use/settings/">Ustawienia</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Konfiguracja</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>
+<div class="more"><b>Więcej informacji</b><p>Dokumentacja techniczna (po angielsku), ze szczegółami i ustawieniami zaawansowanymi: <a href="https://opalehq.github.io/fret/use/settings/">Ustawienia</a> · <a href="https://opalehq.github.io/fret/use/notifications/">Powiadomienia</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Konfiguracja</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>

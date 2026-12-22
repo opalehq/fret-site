@@ -206,7 +206,7 @@ const fr: Dict = {
     },
     privacy: {
       h2: ['Tout reste chez vous.', 'Fret ne parle qu’aux services que vous lui confiez.'],
-      lead: 'Fret tourne sur votre machine. Il n’envoie aucune statistique et ne demande aucun compte chez nous : il contacte seulement les transporteurs de vos liens.',
+      lead: 'Fret tourne sur votre machine. Il n’envoie aucune statistique et ne demande aucun compte chez nous : il contacte seulement les transporteurs de vos liens, et le service de notification que vous réglez, s’il y en a un.',
       title: 'Registre de ce que Fret garde',
       where: 'sur votre machine',
       cols: ['Quoi', 'Où', 'Comment'],
@@ -215,7 +215,7 @@ const fr: Dict = {
         ['Vos clés et vos comptes', 'la même base', '<strong>Chiffrés en AES.</strong> La clé de chiffrement reste dans un fichier que seul Fret peut lire.'],
         ['Votre mot de passe', 'la même base, en empreinte', '<strong>Jamais gardé tel quel :</strong> seulement son empreinte argon2id, qui ne permet pas de le retrouver.'],
         ['Vos fichiers', 'votre dossier de téléchargement', 'Livrés là où vous l’avez choisi, et nulle part ailleurs.'],
-        ['Ce qui sort', 'vers les transporteurs de vos liens', '<strong>Rien d’autre :</strong> ni statistiques, ni rapport, ni compte Opale.'],
+        ['Ce qui sort', 'vers les transporteurs de vos liens, et vers le service de notification que vous réglez', '<strong>Rien d’autre :</strong> ni statistiques, ni rapport, ni compte Opale.'],
       ],
       facts: [
         ['Fermé aux autres sites', 'Une page web ouverte dans votre navigateur ne peut pas commander Fret à votre place.'],
@@ -352,8 +352,9 @@ const fr: Dict = {
       p: 'Le quai garde ce qui bouge, l’entrepôt ce qui est arrivé. Les envois livrés y passent seuls, et le registre se cherche comme un carnet de bord.',
       points: [
         ['Recherche dans le registre', 'un nom d’envoi, de colis, un lien, ou un numéro comme FR-0042'],
+        ['Les allées', 'des dossiers nommés dont les règles rangent vos envois, par extension, transporteur ou nom'],
         ['Rangement automatique', '24 heures après le dernier colis par défaut, de 1 heure à 7 jours, ou jamais'],
-        ['Le stock du disque', 'la place prise et la place qui reste, d’un coup d’œil'],
+        ['Stock et statistiques', 'la place qui reste sur le disque, et vos livraisons dans le temps, par transporteur et par service de débridage'],
       ],
       alt: 'L’entrepôt : le registre des envois rangés et l’étiquette de celui qui est choisi',
     },
@@ -364,6 +365,7 @@ const fr: Dict = {
         ['Jetons d’API', 'créés et révoqués dans les réglages, un par script si vous voulez'],
         ['Flux d’événements', 'chaque changement d’étape, au moment où il arrive'],
         ['Ligne de commande', 'fret add pour expédier, fret status pour suivre le quai'],
+        ['Notifications', 'un message quand un envoi est terminé, par ntfy ou un webhook'],
       ],
       note: 'La ligne de commande parle anglais, comme l’API.',
       aria: 'Exemple de ligne de commande',
@@ -390,18 +392,19 @@ const fr: Dict = {
         'Le quai : portes, priorités, gabarit, horaires du quai, téléchargements en segments avec reprise exacte.',
         'Deux services de débridage, AllDebrid et Real-Debrid, et huit hébergeurs, dont quatre avec les liens de dossiers.',
         'La collecte Click’n’Load et le déballage des archives ZIP, RAR et 7z.',
-        'L’entrepôt : le rangement des envois livrés, un registre où chercher, le stock du disque.',
+        'L’entrepôt : le rangement des envois livrés, un registre où chercher et qui se nettoie, le stock du disque, les statistiques des livraisons.',
+        'Les allées : des dossiers nommés (Films, Séries, ISO…) dont les règles rangent les envois, par extension, transporteur ou nom.',
+        'Les notifications quand un envoi est terminé : ntfy, webhook.',
         'L’interface en huit langues, l’API REST décrite en OpenAPI, la ligne de commande, l’image Docker et les binaires.',
       ] },
-      { key: 'next', title: 'Ensuite', sub: 'L’entrepôt, plus loin.', items: [
-        'Des allées : des destinations nommées (Films, Séries, ISO…) avec des règles de tri par extension, transporteur ou nom, choisies dans le nouvel envoi.',
-        'Le nettoyage du registre : oublier les anciennes entrées après un délai choisi.',
-        'Des statistiques : les livraisons dans le temps, par transporteur et par service de débridage.',
+      { key: 'next', title: 'Ensuite', sub: 'Le moteur de transfert.', items: [
+        'Un banc d’essai : connexions lentes, limites et coupures reproduites, pour mesurer chaque changement du moteur.',
+        'La segmentation dynamique : chaque connexion reste occupée jusqu’au dernier octet.',
+        'Les limites de connexions apprises pour chaque hébergeur, pour ne jamais demander plus qu’il n’accepte.',
         'S.O.K Server: Fret prévient S.O.K Server quand un envoi est livré, pour qu’il range aussitôt les fichiers dans votre médiathèque.',
       ] },
       { key: 'later', title: 'Plus tard', sub: 'Sur la liste.', items: [
         'Plus de transporteurs et de services de débridage.',
-        'Des notifications quand un envoi est livré ou échoue : ntfy, webhooks.',
         'Un import depuis pyLoad : la file et les comptes.',
       ] },
       { key: 'no', title: 'Pas prévu', sub: 'Pour garder Fret simple et sûr.', items: [

@@ -17,6 +17,16 @@ Każda przesyłka jest doręczana do folderu wybranego w nowej przesyłce (na pr
 
 Pobierany plik ma rozszerzenie `.fret`, a przy doręczeniu dostaje swoją prawdziwą nazwę. Plik, który już istnieje, **nigdy nie jest nadpisywany**: paczka jest wtedy oznaczana jako **Już w magazynie**.
 
+## Alejki
+
+**Alejka** to nazwany folder magazynu, na przykład **Filmy** dla `wideo/filmy`. Alejki tworzy się w **Ustawienia › Alejki**, z jedną lub kilkoma regułami:
+
+- **Rozszerzenia**: koniec nazwy pliku, na przykład `mkv, mp4`;
+- **Przewoźnicy**: skąd pochodzi paczka;
+- **Słowa w nazwie**: tekst zawarty w nazwie pliku lub przesyłki.
+
+Gdy wyrusza jej pierwsza paczka, przesyłka bez folderu trafia do **pierwszej** alejki z pasującą regułą. Wystarczy jedna reguła, a cała przesyłka pozostaje razem. Jeśli żadna nie pasuje, trafia do katalogu głównego. Folder lub alejka wybrane w nowej przesyłce mają zawsze pierwszeństwo, a to, co już doręczone, nie jest przenoszone.
+
 ## Odkładanie przesyłek
 
 Przesyłka zostaje **odłożona**, czyli opuszcza rampę i trafia do rejestru, gdy **wszystkie** jej paczki są doręczone:
@@ -41,8 +51,16 @@ Po kliknięciu przesyłki pojawia się jej etykieta, z paczkami i folderem. Moż
 | **Usuń z rejestru** | Przesyłka znika z rejestru; pliki zostają na dysku. |
 | **Usuń pliki** | Kasuje też jej pliki z dysku. Fret prosi o potwierdzenie. |
 
+### Porządki w rejestrze
+
+Rejestr zachowuje wszystko, chyba że w **Ustawienia › Magazyn › Zapominaj odłożone przesyłki** zostanie wybrany czas: 30 dni, 90 dni lub 1 rok. Starsze przesyłki same opuszczają wtedy rejestr. Przesyłka z uszkodzoną paczką, z paczką przewożoną ponownie lub z nieudanym rozpakowaniem zostaje. **Pliki nigdy nie są usuwane**, ale Fret nie rozpoznaje już linków zapomnianej przesyłki.
+
 ## Stan dysku
 
 Po prawej stronie ekranu **Twój dysk** pokazuje zajęte i wolne miejsce oraz największe foldery magazynu.
+
+## Statystyki
+
+U góry ekranu **Statystyki** pokazują paczki doręczone w ciągu ostatnich 30 dni, ostatniego roku lub od początku, z podziałem **Według przewoźnika** i **Według spedytora**. Liczby zostają, gdy przesyłka opuszcza rejestr, i nigdy nie wychodzą poza Państwa komputer.
 
 <div class="more"><b>Więcej informacji</b><p>Dokumentacja techniczna (po angielsku), ze szczegółami i ustawieniami zaawansowanymi: <a href="https://opalehq.github.io/fret/use/warehouse/">Magazyn</a></p></div>

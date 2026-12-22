@@ -30,7 +30,7 @@ Unter den Links stehen vier Felder, alle optional:
 | --- | --- |
 | **Name der Sendung** | Leer: der Dateiname bei einem einzelnen Link, sonst „Sendung mit 3 Paketen“. |
 | **Passwort** | Für geschützte Links (1fichier, MediaFire, WeTransfer oder über einen Spediteur) und für auszupackende Archive. |
-| **Lager** | Ein Ordner in Ihrem Download-Ordner, etwa `series/doc`. Leer: das Stammverzeichnis. |
+| **Lager** | Ein Ordner in Ihrem Download-Ordner, etwa `series/doc`. Leer: das Stammverzeichnis. Mit [Gängen](/de/guide/warehouse#gänge) sortiert **Automatisch** die Sendung nach deren Regeln ein; wählen Sie einen Gang oder **Anderer Ordner**, um selbst zu entscheiden. |
 | **Priorität** | **Standard**, **Express** oder **Über Nacht**, siehe unten. |
 
 Rechts zeigt die **Etikett-Vorschau** die Sendung so, wie sie abfährt: ihr Ordner, ihr Gesamtgewicht, ihre Transporteure und ihre Priorität. Klicken Sie auf **3 Pakete versenden**, oder drücken Sie im Linkfeld <kbd>Cmd</kbd> + <kbd>Enter</kbd> (<kbd>Ctrl</kbd> + <kbd>Enter</kbd>).
@@ -51,7 +51,7 @@ Ein Ordnerlink von MEGA, Google Drive, MediaFire oder Pixeldrain ist eine **Samm
 
 ## Ein bereits bekannter Link
 
-Fret lädt nie zweimal dasselbe herunter. Ein Link, der schon an der Rampe ist oder schon zugestellt wurde, oder eine Datei, die im Zielordner bereits existiert, wird zu einem Paket **Schon im Lager** in der Liste **Retouren**. Nichts wird überschrieben.
+Fret lädt nie zweimal dasselbe herunter. Ein Link, der schon an der Rampe ist oder schon zugestellt wurde, oder eine Datei, die im Zielordner bereits existiert, wird zu einem Paket **Schon im Lager** in der Liste **Retouren**. Nichts wird überschrieben. Eine aus dem Register genommene Sendung ist vergessen: Ihre Links können erneut versendet werden.
 
 Um sie erneut herunterzuladen, löschen oder benennen Sie zuerst die vorhandene Datei um, öffnen Sie dann das Paket und klicken Sie auf **Zurück zur Rampe**.
 

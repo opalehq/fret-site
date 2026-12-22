@@ -206,7 +206,7 @@ const it: Dict = {
     },
     privacy: {
       h2: ['Tutto resta con Lei.', 'Fret parla solo con i servizi a cui Lei lo affida.'],
-      lead: 'Fret funziona sulla Sua macchina. Non invia statistiche e non chiede alcun account presso di noi: contatta solo i vettori dei Suoi link.',
+      lead: 'Fret funziona sulla Sua macchina. Non invia statistiche e non chiede alcun account presso di noi: contatta solo i vettori dei Suoi link e il servizio di notifica che Lei configura, se c’è.',
       title: 'Registro di ciò che Fret conserva',
       where: 'sulla Sua macchina',
       cols: ['Cosa', 'Dove', 'Come'],
@@ -215,7 +215,7 @@ const it: Dict = {
         ['Le Sue chiavi e account', 'lo stesso database', '<strong>Cifrati con AES.</strong> La chiave di cifratura resta in un file che solo Fret può leggere.'],
         ['La Sua password', 'lo stesso database, come hash', '<strong>Mai conservata in chiaro:</strong> solo il suo hash argon2id, da cui non si può ricavarla.'],
         ['I Suoi file', 'la Sua cartella dei download', 'Consegnati dove ha scelto Lei, e da nessun’altra parte.'],
-        ['Ciò che esce', 'verso i vettori dei Suoi link', '<strong>Nient’altro:</strong> nessuna statistica, nessun rapporto, nessun account Opale.'],
+        ['Ciò che esce', 'verso i vettori dei Suoi link e verso il servizio di notifica che Lei configura', '<strong>Nient’altro:</strong> nessuna statistica, nessun rapporto, nessun account Opale.'],
       ],
       facts: [
         ['Chiuso agli altri siti', 'Una pagina web aperta nel Suo browser non può dare ordini a Fret al posto Suo.'],
@@ -352,8 +352,9 @@ const it: Dict = {
       p: 'La banchina tiene ciò che si muove, il magazzino ciò che è arrivato. Le spedizioni consegnate ci passano da sole, e il registro si consulta come un giornale di bordo.',
       points: [
         ['Cercare nel registro', 'un nome di spedizione o di pacco, un link o un numero come FR-0042'],
+        ['Corsie', 'cartelle con un nome le cui regole smistano le Sue spedizioni, per estensione, vettore o nome'],
         ['Archiviazione automatica', '24 ore dopo l’ultimo pacco per impostazione predefinita, da 1 ora a 7 giorni, o mai'],
-        ['Lo stato del disco', 'lo spazio usato e lo spazio libero, a colpo d’occhio'],
+        ['Disco e statistiche', 'lo spazio libero sul disco, e le Sue consegne nel tempo, per vettore e per servizio debrid'],
       ],
       alt: 'Il magazzino: il registro delle spedizioni archiviate e l’etichetta di quella selezionata',
     },
@@ -364,6 +365,7 @@ const it: Dict = {
         ['Token API', 'creati e revocati nelle impostazioni, uno per script se lo desidera'],
         ['Flusso di eventi', 'ogni cambio di tappa, nel momento in cui avviene'],
         ['Riga di comando', 'fret add per spedire, fret status per seguire la banchina'],
+        ['Notifiche', 'un messaggio quando una spedizione è conclusa, tramite ntfy o un webhook'],
       ],
       note: 'La riga di comando parla inglese, come l’API.',
       aria: 'Esempio della riga di comando',
@@ -390,18 +392,19 @@ const it: Dict = {
         'La banchina: porte, priorità, sagoma, orari della banchina, download in segmenti con ripresa esatta.',
         'Due servizi debrid, AllDebrid e Real-Debrid, e otto hoster, quattro dei quali con link di cartelle.',
         'Il ritiro Click’n’Load e lo spacchettamento degli archivi ZIP, RAR e 7z.',
-        'Il magazzino: archiviazione delle spedizioni consegnate, un registro in cui cercare, lo stato del disco.',
+        'Il magazzino: archiviazione delle spedizioni consegnate, un registro in cui cercare e che si ripulisce, lo stato del disco, le statistiche delle consegne.',
+        'Corsie: cartelle con un nome (Film, Serie, ISO…) le cui regole smistano le spedizioni, per estensione, vettore o nome.',
+        'Notifiche quando una spedizione è conclusa: ntfy, webhook.',
         'L’interfaccia in otto lingue, l’API REST descritta in OpenAPI, la riga di comando, l’immagine Docker e i programmi.',
       ] },
-      { key: 'next', title: 'Dopo', sub: 'Il magazzino, più in là.', items: [
-        'Corsie: destinazioni con nome (Film, Serie, ISO…) con regole di smistamento per estensione, vettore o nome, scelte nella nuova spedizione.',
-        'Pulizia del registro: dimenticare le voci vecchie dopo un termine scelto.',
-        'Statistiche: consegne nel tempo, per vettore e per servizio debrid.',
+      { key: 'next', title: 'Dopo', sub: 'Il motore di trasferimento.', items: [
+        'Un banco di prova: connessioni lente, limiti e interruzioni riprodotti, per misurare ogni modifica del motore.',
+        'Segmentazione dinamica: ogni connessione resta occupata fino all’ultimo byte.',
+        'Limiti di connessione appresi per ogni hoster, per non chiedere mai più di quanto accetta.',
         'S.O.K Server: Fret avvisa S.O.K Server quando una spedizione è consegnata, così che ordini subito i file nella Sua libreria multimediale.',
       ] },
       { key: 'later', title: 'Più avanti', sub: 'Nella lista.', items: [
         'Altri vettori e servizi debrid.',
-        'Notifiche quando una spedizione è consegnata o fallisce: ntfy, webhook.',
         'Un’importazione da pyLoad: la coda e gli account.',
       ] },
       { key: 'no', title: 'Non previsto', sub: 'Per mantenere Fret semplice e sicuro.', items: [

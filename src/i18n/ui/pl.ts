@@ -207,7 +207,7 @@ const pl: Dict = {
     },
     privacy: {
       h2: ['Wszystko zostaje u Państwa.', 'Fret rozmawia tylko z usługami, którym go Państwo powierzą.'],
-      lead: 'Fret działa na Państwa komputerze. Nie wysyła statystyk i nie wymaga konta u nas: kontaktuje się tylko z przewoźnikami Państwa linków.',
+      lead: 'Fret działa na Państwa komputerze. Nie wysyła statystyk i nie wymaga konta u nas: kontaktuje się tylko z przewoźnikami Państwa linków oraz z usługą powiadomień, jeśli zostanie ustawiona.',
       title: 'Rejestr tego, co przechowuje Fret',
       where: 'na Państwa komputerze',
       cols: ['Co', 'Gdzie', 'Jak'],
@@ -216,7 +216,7 @@ const pl: Dict = {
         ['Klucze i konta', 'ta sama baza danych', '<strong>Szyfrowane AES.</strong> Klucz szyfrujący leży w pliku, który może czytać tylko Fret.'],
         ['Hasło', 'ta sama baza danych, jako skrót', '<strong>Nigdy nie przechowywane wprost:</strong> tylko jego skrót argon2id, z którego nie da się go odtworzyć.'],
         ['Pliki', 'folder pobierania', 'Doręczane tam, gdzie Państwo wybrali, i nigdzie indziej.'],
-        ['Co wychodzi na zewnątrz', 'do przewoźników Państwa linków', '<strong>Nic poza tym:</strong> żadnych statystyk, raportów ani konta Opale.'],
+        ['Co wychodzi na zewnątrz', 'do przewoźników Państwa linków i do ustawionej przez Państwa usługi powiadomień', '<strong>Nic poza tym:</strong> żadnych statystyk, raportów ani konta Opale.'],
       ],
       facts: [
         ['Zamknięty dla innych stron', 'Strona otwarta w przeglądarce nie może wydawać Fret poleceń w Państwa imieniu.'],
@@ -353,8 +353,9 @@ const pl: Dict = {
       p: 'Rampa trzyma to, co w ruchu, magazyn to, co dotarło. Doręczone przesyłki trafiają tam same, a rejestr przegląda się jak dziennik pokładowy.',
       points: [
         ['Szukanie w rejestrze', 'nazwa przesyłki lub paczki, link albo numer jak FR-0042'],
+        ['Alejki', 'nazwane foldery, których reguły sortują przesyłki według rozszerzenia, przewoźnika lub nazwy'],
         ['Automatyczne odkładanie', 'domyślnie 24 godziny po ostatniej paczce, od 1 godziny do 7 dni, albo nigdy'],
-        ['Stan dysku', 'zajęte i wolne miejsce na pierwszy rzut oka'],
+        ['Stan dysku i statystyki', 'wolne miejsce na dysku oraz doręczenia w czasie, według przewoźnika i usługi debrid'],
       ],
       alt: 'Magazyn: rejestr odłożonych przesyłek i etykieta wybranej',
     },
@@ -365,6 +366,7 @@ const pl: Dict = {
         ['Tokeny API', 'tworzone i unieważniane w ustawieniach, jeśli trzeba, po jednym na skrypt'],
         ['Strumień zdarzeń', 'każda zmiana etapu, w chwili, gdy następuje'],
         ['Wiersz poleceń', 'fret add, by wysłać, fret status, by śledzić rampę'],
+        ['Powiadomienia', 'jedna wiadomość, gdy przesyłka się zakończy, przez ntfy lub webhook'],
       ],
       note: 'Wiersz poleceń mówi po angielsku, tak jak API.',
       aria: 'Przykład wiersza poleceń',
@@ -391,18 +393,19 @@ const pl: Dict = {
         'Rampa: bramy, priorytety, skrajnia, godziny pracy rampy, pobieranie w segmentach z dokładnym wznawianiem.',
         'Dwie usługi debrid, AllDebrid i Real-Debrid, oraz osiem hostingów, z czego cztery z linkami do folderów.',
         'Odbiór Click’n’Load i rozpakowywanie archiwów ZIP, RAR i 7z.',
-        'Magazyn: odkładanie doręczonych przesyłek, rejestr do przeszukiwania, stan dysku.',
+        'Magazyn: odkładanie doręczonych przesyłek, rejestr do przeszukiwania i porządkowania, stan dysku, statystyki doręczeń.',
+        'Alejki: nazwane foldery (Filmy, Seriale, ISO…), których reguły sortują przesyłki według rozszerzenia, przewoźnika lub nazwy.',
+        'Powiadomienia, gdy przesyłka się zakończy: ntfy, webhook.',
         'Interfejs w ośmiu językach, REST API opisane w OpenAPI, wiersz poleceń, obraz Docker i programy.',
       ] },
-      { key: 'next', title: 'Dalej', sub: 'Magazyn, krok dalej.', items: [
-        'Alejki: nazwane miejsca docelowe (Filmy, Seriale, ISO…) z regułami sortowania według rozszerzenia, przewoźnika lub nazwy, wybierane w nowej przesyłce.',
-        'Porządki w rejestrze: zapominanie starych wpisów po wybranym czasie.',
-        'Statystyki: doręczenia w czasie, według przewoźnika i usługi debrid.',
+      { key: 'next', title: 'Dalej', sub: 'Silnik transferu.', items: [
+        'Stanowisko testowe: odtworzone wolne połączenia, limity i przerwy, by mierzyć każdą zmianę silnika.',
+        'Dynamiczna segmentacja: każde połączenie pracuje do ostatniego bajtu.',
+        'Limity połączeń poznawane dla każdego hostingu, by nigdy nie żądać więcej, niż przyjmuje.',
         'S.O.K Server: Fret powiadamia S.O.K Server, gdy przesyłka zostanie doręczona, by od razu uporządkował pliki w Państwa bibliotece multimediów.',
       ] },
       { key: 'later', title: 'Później', sub: 'Na liście.', items: [
         'Więcej przewoźników i usług debrid.',
-        'Powiadomienia, gdy przesyłka zostanie doręczona lub się nie powiedzie: ntfy, webhooki.',
         'Import z pyLoad: kolejka i konta.',
       ] },
       { key: 'no', title: 'Nieplanowane', sub: 'By Fret pozostał prosty i bezpieczny.', items: [

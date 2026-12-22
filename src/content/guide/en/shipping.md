@@ -30,7 +30,7 @@ Under the links, four fields, all optional:
 | --- | --- |
 | **Shipment name** | Empty: the file name for a single link, otherwise “Shipment of 3 parcels”. |
 | **Password** | For protected links (1fichier, MediaFire, WeTransfer, or through a forwarder) and for archives to unpack. |
-| **Warehouse** | A folder inside your download folder, such as `series/doc`. Empty: the root. |
+| **Warehouse** | A folder inside your download folder, such as `series/doc`. Empty: the root. With [aisles](/guide/warehouse#aisles), **Automatic** sorts the shipment by their rules; choose an aisle or **Another folder** to decide yourself. |
 | **Priority** | **Standard**, **Express** or **Overnight**, see below. |
 
 On the right, the **label preview** shows the shipment as it will leave: its folder, its total weight, its carriers and its priority. Click **Ship 3 parcels**, or press <kbd>Cmd</kbd> + <kbd>Enter</kbd> (<kbd>Ctrl</kbd> + <kbd>Enter</kbd>) in the links field.
@@ -51,7 +51,7 @@ A folder link from MEGA, Google Drive, MediaFire or Pixeldrain is a **consignmen
 
 ## A link already known
 
-Fret never downloads the same thing twice. A link already on the dock or already delivered, or a file that already exists in the destination folder, becomes a parcel **Already in the warehouse**, in the **Returns** list. Nothing is overwritten.
+Fret never downloads the same thing twice. A link already on the dock or already delivered, or a file that already exists in the destination folder, becomes a parcel **Already in the warehouse**, in the **Returns** list. Nothing is overwritten. A shipment removed from the register is forgotten: its links can be shipped again.
 
 To download it again, first delete or rename the existing file, then open the parcel and click **Send back to the dock**.
 

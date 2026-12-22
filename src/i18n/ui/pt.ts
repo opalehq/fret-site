@@ -207,7 +207,7 @@ const pt: Dict = {
     },
     privacy: {
       h2: ['Tudo fica consigo.', 'O Fret só fala com os serviços a que o confia.'],
-      lead: 'O Fret funciona na sua máquina. Não envia estatísticas nem pede conta connosco: só contacta as transportadoras das suas ligações.',
+      lead: 'O Fret funciona na sua máquina. Não envia estatísticas nem pede conta connosco: só contacta as transportadoras das suas ligações e o serviço de notificações que configurar, se houver.',
       title: 'Registo do que o Fret guarda',
       where: 'na sua máquina',
       cols: ['O quê', 'Onde', 'Como'],
@@ -216,7 +216,7 @@ const pt: Dict = {
         ['As suas chaves e contas', 'a mesma base de dados', '<strong>Cifradas com AES.</strong> A chave de cifra fica num ficheiro que só o Fret pode ler.'],
         ['A sua palavra-passe', 'a mesma base de dados, como hash', '<strong>Nunca guardada tal como está:</strong> só o seu hash argon2id, que não permite recuperá-la.'],
         ['Os seus ficheiros', 'a sua pasta de transferências', 'Entregues onde escolheu, e em mais lado nenhum.'],
-        ['O que sai', 'para as transportadoras das suas ligações', '<strong>Nada mais:</strong> sem estatísticas, sem relatórios, sem conta Opale.'],
+        ['O que sai', 'para as transportadoras das suas ligações e para o serviço de notificações que configurar', '<strong>Nada mais:</strong> sem estatísticas, sem relatórios, sem conta Opale.'],
       ],
       facts: [
         ['Fechado a outros sites', 'Uma página web aberta no seu navegador não pode dar ordens ao Fret em seu lugar.'],
@@ -353,8 +353,9 @@ const pt: Dict = {
       p: 'O cais guarda o que se move, o armazém o que chegou. Os envios entregues passam para lá sozinhos, e o registo consulta-se como um diário de bordo.',
       points: [
         ['Procurar no registo', 'um nome de envio ou de encomenda, uma ligação ou um número como FR-0042'],
+        ['Corredores', 'pastas com nome cujas regras arrumam os seus envios, por extensão, transportadora ou nome'],
         ['Arrumação automática', '24 horas após a última encomenda por predefinição, de 1 hora a 7 dias, ou nunca'],
-        ['O estado do disco', 'o espaço usado e o espaço livre, num relance'],
+        ['Disco e estatísticas', 'o espaço livre no disco, e as suas entregas ao longo do tempo, por transportadora e por serviço debrid'],
       ],
       alt: 'O armazém: o registo dos envios arrumados e a etiqueta do envio selecionado',
     },
@@ -365,6 +366,7 @@ const pt: Dict = {
         ['Tokens API', 'criados e revogados nas definições, um por script, se quiser'],
         ['Fluxo de eventos', 'cada mudança de etapa, no momento'],
         ['Linha de comandos', 'fret add para enviar, fret status para acompanhar o cais'],
+        ['Notificações', 'uma mensagem quando um envio termina, por ntfy ou um webhook'],
       ],
       note: 'A linha de comandos fala inglês, como a API.',
       aria: 'Exemplo da linha de comandos',
@@ -391,18 +393,19 @@ const pt: Dict = {
         'O cais: portas, prioridades, gabarito, horário do cais, transferências em segmentos com retoma exata.',
         'Dois serviços debrid, AllDebrid e Real-Debrid, e oito serviços de alojamento, quatro deles com ligações de pastas.',
         'A recolha Click’n’Load e a desembalagem de arquivos ZIP, RAR e 7z.',
-        'O armazém: arrumação dos envios entregues, um registo para pesquisar, o estado do disco.',
+        'O armazém: arrumação dos envios entregues, um registo para pesquisar e que se limpa, o estado do disco, as estatísticas das entregas.',
+        'Corredores: pastas com nome (Filmes, Séries, ISO…) cujas regras arrumam os envios, por extensão, transportadora ou nome.',
+        'Notificações quando um envio termina: ntfy, webhook.',
         'A interface em oito línguas, a API REST descrita em OpenAPI, a linha de comandos, a imagem Docker e os programas.',
       ] },
-      { key: 'next', title: 'A seguir', sub: 'O armazém, mais longe.', items: [
-        'Corredores: destinos com nome (Filmes, Séries, ISO…) com regras de triagem por extensão, transportadora ou nome, escolhidos no novo envio.',
-        'Limpeza do registo: esquecer as entradas antigas após um prazo escolhido.',
-        'Estatísticas: entregas ao longo do tempo, por transportadora e por serviço debrid.',
+      { key: 'next', title: 'A seguir', sub: 'O motor de transferência.', items: [
+        'Um banco de ensaio: ligações lentas, limites e cortes reproduzidos, para medir cada alteração do motor.',
+        'Segmentação dinâmica: cada ligação fica ocupada até ao último byte.',
+        'Limites de ligações aprendidos para cada serviço de alojamento, para nunca pedir mais do que ele aceita.',
         'S.O.K Server: o Fret avisa o S.O.K Server quando um envio é entregue, para que arrume os ficheiros na sua biblioteca multimédia de imediato.',
       ] },
       { key: 'later', title: 'Mais tarde', sub: 'Na lista.', items: [
         'Mais transportadoras e serviços debrid.',
-        'Notificações quando um envio é entregue ou falha: ntfy, webhooks.',
         'Uma importação do pyLoad: a fila e as contas.',
       ] },
       { key: 'no', title: 'Não previsto', sub: 'Para manter o Fret simples e seguro.', items: [

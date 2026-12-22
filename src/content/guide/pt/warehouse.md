@@ -17,6 +17,16 @@ Cada envio é entregue na pasta escolhida no novo envio (`series/doc`, por exemp
 
 Um ficheiro a ser transferido tem a extensão `.fret`, e recebe o seu nome real na entrega. Um ficheiro que já existe **nunca é substituído**: a encomenda é marcada **Já no armazém** em vez disso.
 
+## Corredores
+
+Um **corredor** é uma pasta do armazém com nome, como **Filmes** para `vídeo/filmes`. Crie os seus em **Definições › Corredores**, com uma ou várias regras:
+
+- **Extensões**: o fim do nome do ficheiro, como `mkv, mp4`;
+- **Transportadoras**: de onde vem a encomenda;
+- **Palavras no nome**: um texto presente no nome do ficheiro ou do envio.
+
+À partida da sua primeira encomenda, um envio sem pasta vai para o **primeiro** corredor com uma regra correspondente. Basta uma regra, e todo o envio fica junto. Se nenhuma corresponder, vai para a raiz. Uma pasta ou um corredor escolhidos no novo envio têm sempre prioridade, e nada do que já foi entregue é movido.
+
 ## Arrumar os envios
 
 Um envio é **arrumado**, ou seja, deixa o cais e vai para o registo, quando **todas** as suas encomendas estão entregues:
@@ -41,8 +51,16 @@ Clique num envio: aparece a sua etiqueta, com as encomendas e a pasta. Pode ent�
 | **Tirar do registo** | O envio sai do registo; os ficheiros ficam no disco. |
 | **Eliminar os ficheiros** | Apaga também os seus ficheiros do disco. O Fret pede confirmação. |
 
+### Limpar o registo
+
+O registo guarda tudo, a menos que escolha um prazo em **Definições › Armazém › Esquecer os envios arrumados**: 30 dias, 90 dias ou 1 ano. Os envios mais antigos deixam então o registo sozinhos. Um envio com uma encomenda danificada, uma encomenda de novo em transporte ou uma desembalagem falhada fica. **Os seus ficheiros nunca são eliminados**, mas o Fret deixa de reconhecer as ligações de um envio esquecido.
+
 ## O estado do disco
 
 À direita do ecrã, **O teu disco** mostra o espaço usado e o espaço livre, e as pastas mais pesadas do armazém.
+
+## As estatísticas
+
+No topo do ecrã, **Estatísticas** mostra as encomendas entregues nos últimos 30 dias, no último ano ou desde o início, com a sua repartição **Por transportadora** e **Por transitário**. Os números ficam quando um envio deixa o registo, e nunca saem da sua máquina.
 
 <div class="more"><b>Para saber mais</b><p>A documentação técnica (em inglês), para os detalhes e as definições avançadas: <a href="https://opalehq.github.io/fret/use/warehouse/">O armazém</a></p></div>

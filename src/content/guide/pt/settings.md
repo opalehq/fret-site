@@ -1,10 +1,10 @@
 ---
 title: Definições
-description: Todas as definições do Fret em palavras simples. Tudo se aplica de imediato, sem reiniciar.
+description: Todas as definições do Fret em palavras simples. Tudo se aplica sem reiniciar.
 order: 8
 ---
 
-Abra as definições com a roda dentada, no canto superior direito. Tudo o que mudar aplica-se **de imediato**, sem reiniciar o Fret.
+Abra as definições com a roda dentada, no canto superior direito. Tudo o que mudar aplica-se **sem reiniciar o Fret**. Se uma secção tiver um botão para guardar, clique nele.
 
 ## Gabarito
 
@@ -26,12 +26,27 @@ Faixas semanais para fechar o cais, limitar o gabarito ou abrir a faixa dos envi
 
 Quanto tempo um envio totalmente entregue fica no cais antes de passar para o [armazém](/pt/guide/warehouse): 1 hora, 6 horas, 1 dia (predefinição), 3 dias, 7 dias, ou **Nunca**.
 
+**Esquecer os envios arrumados**: após 30 dias, 90 dias, 1 ano, ou **Nunca** (predefinição). Só o [registo](/pt/guide/warehouse) é limpo, os seus ficheiros ficam.
+
+## Corredores
+
+Pastas com nome cujas regras arrumam os envios. A ordem conta: ganha o primeiro corredor que corresponder. Ver [O armazém](/pt/guide/warehouse#corredores). Depois, clique em **Guardar os corredores**.
+
 ## Recolha e desembalagem
 
 - **Recolha (Click'n'Load)**: receber as ligações de sites e extensões. Ver [Enviar a partir do navegador](/pt/guide/browser).
 - **Confirmar os envios recolhidos**: os envios recolhidos esperam pela sua aprovação no cais. Ativado por predefinição, e é melhor deixar assim.
 - **Desembalagem automática** e **Deitar fora as caixas**: ver [Desembalagem](/pt/guide/unpacking).
 - **Palavras-passe guardadas**: uma por linha, tentadas depois da do envio.
+
+## Notificações
+
+Uma mensagem por envio, quando já nada se mexe nele, desembalagem incluída: entregue, ou quantas encomendas falharam. Uma encomenda que retém não é uma falha: a mensagem espera por ela.
+
+- **ntfy**: instale a aplicação ntfy no telemóvel, subscreva um tópico e escreva o mesmo em **Tópico**. Num servidor público, quem souber o tópico lê as suas mensagens: escolha um nome impossível de adivinhar.
+- **Webhook**: um endereço que recebe o resultado, para as suas próprias ferramentas.
+
+Guarde e clique em **Enviar um teste** para verificar que chega.
 
 ## Aspeto
 
@@ -48,4 +63,4 @@ Estas escolhas só se aplicam **a este navegador**:
 
 Os tokens permitem à linha de comandos e aos seus scripts usar o Fret sem navegador. Dê um nome ao token, clique em **Criar** e depois em **Copiar**: é mostrado **uma só vez**. **Revogar** elimina-o, e os scripts que o usavam perdem o acesso de imediato.
 
-<div class="more"><b>Para saber mais</b><p>A documentação técnica (em inglês), para os detalhes e as definições avançadas: <a href="https://opalehq.github.io/fret/use/settings/">Definições</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuração</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>
+<div class="more"><b>Para saber mais</b><p>A documentação técnica (em inglês), para os detalhes e as definições avançadas: <a href="https://opalehq.github.io/fret/use/settings/">Definições</a> · <a href="https://opalehq.github.io/fret/use/notifications/">Notificações</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuração</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>

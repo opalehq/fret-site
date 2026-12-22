@@ -1,10 +1,10 @@
 ---
 title: Les réglages
-description: Chaque réglage de Fret expliqué simplement. Tout s'applique aussitôt, sans redémarrer.
+description: Chaque réglage de Fret expliqué simplement. Tout s'applique sans redémarrer.
 order: 8
 ---
 
-Ouvrez les réglages avec la roue dentée, en haut à droite. Tout ce que vous changez s'applique **tout de suite**, sans redémarrer Fret.
+Ouvrez les réglages avec la roue dentée, en haut à droite. Tout ce que vous changez s'applique **sans redémarrer Fret**. Quand une section a un bouton d'enregistrement, cliquez dessus.
 
 ## Gabarit
 
@@ -26,12 +26,27 @@ Des plages chaque semaine pour fermer le quai, limiter le gabarit, ou ouvrir le 
 
 Combien de temps un envoi entièrement livré reste sur le quai avant de passer à l'[entrepôt](/fr/guide/warehouse) : 1 heure, 6 heures, 1 jour (par défaut), 3 jours, 7 jours, ou **Jamais**.
 
+**Oublier les envois rangés** : après 30 jours, 90 jours, 1 an, ou **Jamais** (par défaut). Seul le [registre](/fr/guide/warehouse) est nettoyé, vos fichiers restent.
+
+## Allées
+
+Des dossiers nommés dont les règles rangent les envois. L'ordre compte : la première allée qui correspond l'emporte. Voir [L'entrepôt](/fr/guide/warehouse#les-allées). Cliquez ensuite sur **Enregistrer les allées**.
+
 ## Collecte et déballage
 
 - **Collecte (Click'n'Load)** : recevoir les liens des sites et des extensions. Voir [Envoyer depuis le navigateur](/fr/guide/browser).
 - **Confirmer les envois collectés** : les envois collectés attendent votre accord sur le quai. Activé par défaut, et mieux vaut le laisser ainsi.
 - **Déballage automatique** et **Jeter les cartons** : voir [Le déballage](/fr/guide/unpacking).
 - **Mots de passe enregistrés** : un par ligne, essayés après celui de l'envoi.
+
+## Notifications
+
+Un message par envoi, quand plus rien n'y bouge, déballage compris : livré, ou combien de colis sont en échec. Un colis que vous retenez n'est pas un échec : le message l'attend.
+
+- **ntfy** : installez l'application ntfy sur votre téléphone, abonnez-vous à un sujet, et tapez le même dans **Sujet**. Sur un serveur public, quiconque connaît le sujet lit vos messages : choisissez un nom impossible à deviner.
+- **Webhook** : une adresse qui reçoit le résultat, pour vos propres outils.
+
+Enregistrez, puis cliquez sur **Envoyer un test** pour vérifier qu'il arrive.
 
 ## Apparence
 
@@ -48,4 +63,4 @@ Ces choix ne valent que **pour ce navigateur** :
 
 Les jetons permettent à la ligne de commande et à vos scripts d'utiliser Fret sans navigateur. Donnez un nom au jeton, cliquez sur **Créer**, puis **Copier** : il n'est affiché **qu'une seule fois**. **Révoquer** le supprime, et les scripts qui s'en servaient perdent l'accès aussitôt.
 
-<div class="more"><b>Pour aller plus loin</b><p>La documentation technique, pour les détails et les réglages avancés : <a href="https://opalehq.github.io/fret/use/settings/">Réglages</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuration</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>
+<div class="more"><b>Pour aller plus loin</b><p>La documentation technique, pour les détails et les réglages avancés : <a href="https://opalehq.github.io/fret/use/settings/">Réglages</a> · <a href="https://opalehq.github.io/fret/use/notifications/">Notifications</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuration</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>

@@ -30,7 +30,7 @@ Bajo los enlaces, cuatro campos, todos opcionales:
 | --- | --- |
 | **Nombre del envío** | Vacío: el nombre del archivo para un solo enlace, si no «Envío de 3 paquetes». |
 | **Contraseña** | Para los enlaces protegidos (1fichier, MediaFire, WeTransfer, o a través de un transitario) y para los archivos comprimidos que hay que desempaquetar. |
-| **Almacén** | Una carpeta dentro de su carpeta de descargas, como `series/doc`. Vacío: la raíz. |
+| **Almacén** | Una carpeta dentro de su carpeta de descargas, como `series/doc`. Vacío: la raíz. Con [pasillos](/es/guide/warehouse#pasillos), **Automático** ordena el envío según sus reglas; elija un pasillo u **Otra carpeta** para decidir usted. |
 | **Prioridad** | **Estándar**, **Exprés** o **Nocturno**, ver más abajo. |
 
 A la derecha, la **vista previa de la etiqueta** muestra el envío tal como saldrá: su carpeta, su peso total, sus transportistas y su prioridad. Haga clic en **Enviar 3 paquetes**, o pulse <kbd>Cmd</kbd> + <kbd>Enter</kbd> (<kbd>Ctrl</kbd> + <kbd>Enter</kbd>) en el campo de enlaces.
@@ -51,7 +51,7 @@ Un enlace de carpeta de MEGA, Google Drive, MediaFire o Pixeldrain es un **grupa
 
 ## Un enlace ya conocido
 
-Fret nunca descarga dos veces lo mismo. Un enlace que ya está en el muelle o ya se ha entregado, o un archivo que ya existe en la carpeta de destino, se convierte en un paquete **Ya en el almacén**, en la lista **Devoluciones**. Nada se sobrescribe.
+Fret nunca descarga dos veces lo mismo. Un enlace que ya está en el muelle o ya se ha entregado, o un archivo que ya existe en la carpeta de destino, se convierte en un paquete **Ya en el almacén**, en la lista **Devoluciones**. Nada se sobrescribe. Un envío quitado del registro queda olvidado: sus enlaces pueden enviarse de nuevo.
 
 Para descargarlo de nuevo, primero elimine o cambie el nombre del archivo existente, luego abra el paquete y haga clic en **Devolver al muelle**.
 

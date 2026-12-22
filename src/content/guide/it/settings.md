@@ -1,10 +1,10 @@
 ---
 title: Impostazioni
-description: Tutte le impostazioni di Fret in parole semplici. Tutto si applica subito, senza riavvio.
+description: Tutte le impostazioni di Fret in parole semplici. Tutto si applica senza riavvio.
 order: 8
 ---
 
-Apra le impostazioni con l’ingranaggio, in alto a destra. Tutto ciò che cambia si applica **subito**, senza riavviare Fret.
+Apra le impostazioni con l’ingranaggio, in alto a destra. Tutto ciò che cambia si applica **senza riavviare Fret**. Se una sezione ha un pulsante per salvare, clicchi su di esso.
 
 ## Sagoma
 
@@ -26,12 +26,27 @@ Fasce settimanali per chiudere la banchina, ridurre la sagoma o aprire la fascia
 
 Quanto tempo una spedizione completamente consegnata resta in banchina prima di passare al [magazzino](/it/guide/warehouse): 1 ora, 6 ore, 1 giorno (predefinito), 3 giorni, 7 giorni, o **Mai**.
 
+**Dimentica le spedizioni archiviate**: dopo 30 giorni, 90 giorni, 1 anno, o **Mai** (predefinito). Si ripulisce solo il [registro](/it/guide/warehouse), i Suoi file restano.
+
+## Corsie
+
+Cartelle con un nome le cui regole smistano le spedizioni. L’ordine conta: vince la prima corsia che corrisponde. Vedi [Il magazzino](/it/guide/warehouse#corsie). Poi clicchi su **Salva le corsie**.
+
 ## Ritiro e spacchettamento
 
 - **Ritiro (Click'n'Load)**: ricevere i link dei siti web e delle estensioni. Vedi [Inviare dal browser](/it/guide/browser).
 - **Conferma le spedizioni ritirate**: le spedizioni ritirate aspettano il Suo via libera in banchina. Attivo per impostazione predefinita, ed è meglio lasciarlo così.
 - **Spacchettamento automatico** e **Butta le scatole**: vedi [Spacchettamento](/it/guide/unpacking).
 - **Password salvate**: una per riga, provate dopo quella della spedizione.
+
+## Notifiche
+
+Un messaggio per spedizione, quando non vi si muove più nulla, spacchettamento compreso: consegnata, o quanti pacchi non sono riusciti. Un pacco che Lei trattiene non è un errore: il messaggio lo aspetta.
+
+- **ntfy**: installi l’app ntfy sul telefono, si iscriva a un argomento e scriva lo stesso in **Argomento**. Su un server pubblico, chi conosce l’argomento legge i Suoi messaggi: scelga un nome impossibile da indovinare.
+- **Webhook**: un indirizzo che riceve il risultato, per i Suoi strumenti.
+
+Salvi, poi clicchi su **Invia una prova** per verificare che arrivi.
 
 ## Aspetto
 
@@ -48,4 +63,4 @@ Queste scelte valgono solo **per questo browser**:
 
 I token permettono alla riga di comando e ai Suoi script di usare Fret senza browser. Dia un nome al token, clicchi su **Crea**, poi su **Copia**: viene mostrato **una sola volta**. **Revoca** lo elimina, e gli script che lo usavano perdono subito l’accesso.
 
-<div class="more"><b>Per saperne di più</b><p>La documentazione tecnica (in inglese), per i dettagli e le impostazioni avanzate: <a href="https://opalehq.github.io/fret/use/settings/">Impostazioni</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configurazione</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>
+<div class="more"><b>Per saperne di più</b><p>La documentazione tecnica (in inglese), per i dettagli e le impostazioni avanzate: <a href="https://opalehq.github.io/fret/use/settings/">Impostazioni</a> · <a href="https://opalehq.github.io/fret/use/notifications/">Notifiche</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configurazione</a> · <a href="https://opalehq.github.io/fret/api/">API</a></p></div>

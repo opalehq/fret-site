@@ -30,7 +30,7 @@ Sotto i link, quattro campi, tutti facoltativi:
 | --- | --- |
 | **Nome della spedizione** | Vuoto: il nome del file per un solo link, altrimenti «Spedizione di 3 pacchi». |
 | **Password** | Per i link protetti (1fichier, MediaFire, WeTransfer, o tramite uno spedizioniere) e per gli archivi da spacchettare. |
-| **Magazzino** | Una cartella dentro la Sua cartella dei download, come `series/doc`. Vuoto: la radice. |
+| **Magazzino** | Una cartella dentro la Sua cartella dei download, come `series/doc`. Vuoto: la radice. Con le [corsie](/it/guide/warehouse#corsie), **Automatica** smista la spedizione secondo le loro regole; scelga una corsia o **Un’altra cartella** per decidere Lei. |
 | **Priorità** | **Standard**, **Express** o **Notturno**, vedi sotto. |
 
 A destra, l’**anteprima dell’etichetta** mostra la spedizione così come partirà: la cartella, il peso totale, i vettori e la priorità. Clicchi su **Spedisci 3 pacchi**, o prema <kbd>Cmd</kbd> + <kbd>Enter</kbd> (<kbd>Ctrl</kbd> + <kbd>Enter</kbd>) nel campo dei link.
@@ -51,7 +51,7 @@ Un link di cartella di MEGA, Google Drive, MediaFire o Pixeldrain è un **collet
 
 ## Un link già noto
 
-Fret non scarica mai due volte la stessa cosa. Un link già in banchina o già consegnato, o un file che esiste già nella cartella di destinazione, diventa un pacco **Già in magazzino**, nella lista **Resi**. Niente viene sovrascritto.
+Fret non scarica mai due volte la stessa cosa. Un link già in banchina o già consegnato, o un file che esiste già nella cartella di destinazione, diventa un pacco **Già in magazzino**, nella lista **Resi**. Niente viene sovrascritto. Una spedizione tolta dal registro è dimenticata: i suoi link possono essere spediti di nuovo.
 
 Per scaricarlo di nuovo, prima elimini o rinomini il file esistente, poi apra il pacco e clicchi su **Rimanda in banchina**.
 

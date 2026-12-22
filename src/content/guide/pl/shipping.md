@@ -30,7 +30,7 @@ Pod linkami są cztery pola, wszystkie opcjonalne:
 | --- | --- |
 | **Nazwa przesyłki** | Puste: nazwa pliku przy jednym linku, w przeciwnym razie „Przesyłka z 3 paczkami”. |
 | **Hasło** | Do chronionych linków (1fichier, MediaFire, WeTransfer lub przez spedytora) i do archiwów do rozpakowania. |
-| **Magazyn** | Folder wewnątrz folderu pobierania, na przykład `series/doc`. Puste: katalog główny. |
+| **Magazyn** | Folder wewnątrz folderu pobierania, na przykład `series/doc`. Puste: katalog główny. Gdy są [alejki](/pl/guide/warehouse#alejki), **Automatycznie** sortuje przesyłkę według ich reguł; alejkę lub **Inny folder** można też wybrać ręcznie. |
 | **Priorytet** | **Standard**, **Ekspres** lub **Nocna**, patrz niżej. |
 
 Po prawej **podgląd etykiety** pokazuje przesyłkę tak, jak wyjedzie: folder, łączną wagę, przewoźników i priorytet. Proszę kliknąć **Wyślij 3 paczki** albo nacisnąć <kbd>Cmd</kbd> + <kbd>Enter</kbd> (<kbd>Ctrl</kbd> + <kbd>Enter</kbd>) w polu linków.
@@ -51,7 +51,7 @@ Link do folderu z MEGA, Google Drive, MediaFire lub Pixeldrain to **przesyłka z
 
 ## Link już znany
 
-Fret nigdy nie pobiera dwa razy tego samego. Link, który jest już na rampie lub został już doręczony, albo plik, który już istnieje w folderze docelowym, staje się paczką **Już w magazynie** na liście **Zwroty**. Nic nie zostaje nadpisane.
+Fret nigdy nie pobiera dwa razy tego samego. Link, który jest już na rampie lub został już doręczony, albo plik, który już istnieje w folderze docelowym, staje się paczką **Już w magazynie** na liście **Zwroty**. Nic nie zostaje nadpisane. Przesyłka usunięta z rejestru zostaje zapomniana: jej linki można wysłać ponownie.
 
 Aby pobrać go ponownie, należy najpierw usunąć istniejący plik lub zmienić jego nazwę, a potem otworzyć paczkę i kliknąć **Odeślij na rampę**.
 

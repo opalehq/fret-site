@@ -17,6 +17,16 @@ Chaque envoi est livré dans le dossier choisi dans le nouvel envoi (`séries/do
 
 Un fichier en cours de téléchargement porte l'extension `.fret`, puis prend son vrai nom à la livraison. Un fichier qui existe déjà n'est **jamais écrasé** : le colis est marqué **Déjà en entrepôt** à la place.
 
+## Les allées
+
+Une **allée** est un dossier nommé de l'entrepôt, par exemple **Films** pour `vidéo/films`. Créez les vôtres dans **Réglages › Allées**, avec une ou plusieurs règles :
+
+- **Extensions** : la fin du nom du fichier, par exemple `mkv, mp4` ;
+- **Transporteurs** : d'où vient le colis ;
+- **Mots dans le nom** : un texte présent dans le nom du fichier ou de l'envoi.
+
+Au départ de son premier colis, un envoi sans dossier va dans la **première** allée dont une règle correspond. Une seule règle suffit, et tout l'envoi reste ensemble. Sinon, il va à la racine. Un dossier ou une allée choisis dans le nouvel envoi l'emportent toujours, et rien de déjà livré n'est déplacé.
+
 ## Ranger les envois
 
 Un envoi est **rangé**, il quitte le quai pour le registre, quand **tous** ses colis sont livrés :
@@ -41,8 +51,16 @@ Cliquez sur un envoi : son étiquette s'affiche, avec ses colis et son dossier. 
 | **Retirer du registre** | L'envoi disparaît du registre ; les fichiers restent sur le disque. |
 | **Supprimer les fichiers** | Efface aussi ses fichiers du disque. Fret demande confirmation. |
 
+### Nettoyer le registre
+
+Le registre garde tout, sauf si vous choisissez un délai dans **Réglages › Entrepôt › Oublier les envois rangés** : 30 jours, 90 jours ou 1 an. Les envois plus anciens quittent alors le registre tout seuls. Un envoi avec un colis abîmé, un colis renvoyé au quai ou un déballage en échec y reste. **Vos fichiers ne sont jamais supprimés**, mais Fret ne reconnaît plus les liens d'un envoi oublié.
+
 ## Le stock du disque
 
 À droite de l'écran, **Ton disque** montre la place prise et la place libre, et les dossiers les plus lourds de l'entrepôt.
+
+## Les statistiques
+
+En haut de l'écran, **Statistiques** montre les colis livrés sur les 30 derniers jours, sur la dernière année ou depuis le début, avec leur répartition **Par transporteur** et **Par transitaire**. Les chiffres restent quand un envoi quitte le registre, et ils ne sortent jamais de votre machine.
 
 <div class="more"><b>Pour aller plus loin</b><p>La documentation technique, pour les détails et les réglages avancés : <a href="https://opalehq.github.io/fret/use/warehouse/">L'entrepôt</a></p></div>

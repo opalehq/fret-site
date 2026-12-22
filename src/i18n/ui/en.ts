@@ -210,7 +210,7 @@ const en = {
     },
     privacy: {
       h2: ['Everything stays with you.', 'Fret only talks to the services you trust it with.'],
-      lead: 'Fret runs on your machine. It sends no statistics and asks for no account with us: it only contacts the carriers of your links.',
+      lead: 'Fret runs on your machine. It sends no statistics and asks for no account with us: it only contacts the carriers of your links, and the notification service you set up, if any.',
       title: 'Register of what Fret keeps',
       where: 'on your machine',
       cols: ['What', 'Where', 'How'],
@@ -219,7 +219,7 @@ const en = {
         ['Your keys and accounts', 'the same database', '<strong>Encrypted with AES.</strong> The encryption key stays in a file only Fret can read.'],
         ['Your password', 'the same database, as a hash', '<strong>Never kept as is:</strong> only its argon2id hash, which cannot give it back.'],
         ['Your files', 'your download folder', 'Delivered where you chose, and nowhere else.'],
-        ['What goes out', 'to the carriers of your links', '<strong>Nothing else:</strong> no statistics, no report, no Opale account.'],
+        ['What goes out', 'to the carriers of your links, and to the notification service you set up', '<strong>Nothing else:</strong> no statistics, no report, no Opale account.'],
       ],
       facts: [
         ['Closed to other sites', 'A web page open in your browser cannot order Fret around in your place.'],
@@ -356,8 +356,9 @@ const en = {
       p: 'The dock keeps what moves, the warehouse what has arrived. Delivered shipments move there on their own, and the register can be searched like a logbook.',
       points: [
         ['Search the register', 'a shipment or parcel name, a link, or a number like FR-0042'],
+        ['Aisles', 'named folders whose rules sort your shipments, by extension, carrier or name'],
         ['Automatic storing', '24 hours after the last parcel by default, from 1 hour to 7 days, or never'],
-        ['The stock of the disk', 'the space used and the space left, at a glance'],
+        ['Stock and statistics', 'the space left on the disk, and your deliveries over time, by carrier and by debrid service'],
       ],
       alt: 'The warehouse: the register of stored shipments and the label of the selected one',
     },
@@ -368,6 +369,7 @@ const en = {
         ['API tokens', 'created and revoked in the settings, one per script if you wish'],
         ['Event stream', 'each change of step, as it happens'],
         ['Command line', 'fret add to ship, fret status to follow the dock'],
+        ['Notifications', 'one message when a shipment is over, through ntfy or a webhook'],
       ],
       note: 'The command line speaks English, like the API.',
       aria: 'Example of the command line',
@@ -394,18 +396,19 @@ const en = {
         'The dock: doors, priorities, gauge, dock hours, segmented downloads with exact resume.',
         'Two debrid services, AllDebrid and Real-Debrid, and eight hosters, four of them with folder links.',
         'Click’n’Load collection and the unpacking of ZIP, RAR and 7z archives.',
-        'The warehouse: storing delivered shipments, a register to search, the stock of the disk.',
+        'The warehouse: storing delivered shipments, a register to search and clean up, the stock of the disk, statistics of the deliveries.',
+        'Aisles: named folders (Films, Series, ISO…) whose rules sort the shipments, by extension, carrier or name.',
+        'Notifications when a shipment is over: ntfy, webhook.',
         'The interface in eight languages, the REST API described in OpenAPI, the command line, the Docker image and the binaries.',
       ] },
-      { key: 'next', title: 'Next', sub: 'The warehouse, further.', items: [
-        'Aisles: named destinations (Films, Series, ISO…) with sorting rules by extension, carrier or name, chosen in the new shipment.',
-        'Register cleanup: forget old entries after a chosen delay.',
-        'Statistics: deliveries over time, by carrier and by debrid service.',
+      { key: 'next', title: 'Next', sub: 'The transfer engine.', items: [
+        'A test bench: slow connections, limits and cuts reproduced, to measure every change to the engine.',
+        'Dynamic segmentation: every connection stays busy until the last byte.',
+        'Connection limits learned for each host, so that Fret never asks for more than it accepts.',
         'S.O.K Server: Fret tells S.O.K Server when a shipment is delivered, so that it files the files into your media library at once.',
       ] },
       { key: 'later', title: 'Later', sub: 'On the list.', items: [
         'More carriers and debrid services.',
-        'Notifications when a shipment is delivered or fails: ntfy, webhooks.',
         'An import from pyLoad: the queue and the accounts.',
       ] },
       { key: 'no', title: 'Not planned', sub: 'To keep Fret simple and safe.', items: [

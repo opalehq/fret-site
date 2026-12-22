@@ -17,6 +17,16 @@ Each shipment is delivered into the folder chosen in the new shipment (`series/d
 
 A file being downloaded carries the `.fret` extension, then takes its real name on delivery. A file that already exists is **never overwritten**: the parcel is marked **Already in the warehouse** instead.
 
+## Aisles
+
+An **aisle** is a named folder of the warehouse, such as **Films** for `video/films`. Create yours in **Settings › Aisles**, with one or more rules:
+
+- **Extensions**: the end of the file name, such as `mkv, mp4`;
+- **Carriers**: where the parcel comes from;
+- **Words in the name**: a text found in the name of the file or of the shipment.
+
+When its first parcel leaves, a shipment sent without a folder goes to the **first** aisle with a matching rule. One rule is enough, and the whole shipment stays together. Without a match, it goes to the root. A folder or an aisle chosen in the new shipment always wins, and nothing already delivered is moved.
+
 ## Storing shipments
 
 A shipment is **stored**, it leaves the dock for the register, when **all** its parcels are delivered:
@@ -41,8 +51,16 @@ Click a shipment: its label shows, with its parcels and its folder. You can then
 | **Remove from the register** | The shipment leaves the register; the files stay on the disk. |
 | **Delete the files** | Also erases its files from the disk. Fret asks for confirmation. |
 
+### Cleaning up the register
+
+The register keeps everything, unless you choose a delay in **Settings › Warehouse › Forget stored shipments**: 30 days, 90 days or 1 year. Older shipments then leave the register on their own. One with a damaged parcel, a parcel carried again or a failed unpacking stays. **Your files are never deleted**, but Fret no longer recognises the links of a forgotten shipment.
+
 ## The stock of the disk
 
 On the right of the screen, **Your disk** shows the space used and the space left, and the heaviest folders of the warehouse.
+
+## Statistics
+
+At the top of the screen, **Statistics** shows the parcels delivered over the last 30 days, the last year or since the beginning, with their split **By carrier** and **By forwarder**. The figures stay when a shipment leaves the register, and they never leave your machine.
 
 <div class="more"><b>Go further</b><p>The technical documentation, for the details and the advanced settings: <a href="https://opalehq.github.io/fret/use/warehouse/">The warehouse</a></p></div>

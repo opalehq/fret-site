@@ -30,7 +30,7 @@ Sous les liens, quatre champs, tous facultatifs :
 | --- | --- |
 | **Nom de l'envoi** | Vide : le nom du fichier pour un seul lien, sinon « Envoi de 3 colis ». |
 | **Mot de passe** | Pour les liens protégés (1fichier, MediaFire, WeTransfer, ou via un transitaire) et pour les archives à déballer. |
-| **Entrepôt** | Un dossier dans votre dossier de téléchargement, par exemple `séries/doc`. Vide : à la racine. |
+| **Entrepôt** | Un dossier dans votre dossier de téléchargement, par exemple `séries/doc`. Vide : à la racine. Avec des [allées](/fr/guide/warehouse#les-allées), **Automatique** range l'envoi selon leurs règles ; choisissez une allée ou **Un autre dossier** pour décider vous-même. |
 | **Priorité** | **Standard**, **Express** ou **De nuit**, voir plus bas. |
 
 À droite, l'**aperçu de l'étiquette** montre l'envoi tel qu'il partira : son dossier, son poids total, ses transporteurs et sa priorité. Cliquez sur **Expédier 3 colis**, ou appuyez sur <kbd>Cmd</kbd> + <kbd>Entrée</kbd> (<kbd>Ctrl</kbd> + <kbd>Entrée</kbd>) dans le champ des liens.
@@ -51,7 +51,7 @@ Un lien de dossier MEGA, Google Drive, MediaFire ou Pixeldrain est un **groupage
 
 ## Un lien déjà connu
 
-Fret ne télécharge jamais deux fois la même chose. Un lien déjà sur le quai ou déjà livré, ou un fichier qui existe déjà dans le dossier de destination, devient un colis **Déjà en entrepôt**, rangé dans la liste **Retours**. Rien n'est écrasé.
+Fret ne télécharge jamais deux fois la même chose. Un lien déjà sur le quai ou déjà livré, ou un fichier qui existe déjà dans le dossier de destination, devient un colis **Déjà en entrepôt**, rangé dans la liste **Retours**. Rien n'est écrasé. Un envoi retiré du registre est oublié : ses liens peuvent être expédiés de nouveau.
 
 Pour le télécharger de nouveau, supprimez ou renommez d'abord le fichier existant, puis ouvrez le colis et cliquez sur **Renvoyer au quai**.
 

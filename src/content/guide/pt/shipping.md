@@ -30,7 +30,7 @@ Por baixo das ligações, quatro campos, todos opcionais:
 | --- | --- |
 | **Nome do envio** | Vazio: o nome do ficheiro para uma só ligação, caso contrário «Envio de 3 encomendas». |
 | **Palavra-passe** | Para ligações protegidas (1fichier, MediaFire, WeTransfer, ou através de um transitário) e para arquivos a desembalar. |
-| **Armazém** | Uma pasta dentro da sua pasta de transferências, como `series/doc`. Vazio: a raiz. |
+| **Armazém** | Uma pasta dentro da sua pasta de transferências, como `series/doc`. Vazio: a raiz. Com [corredores](/pt/guide/warehouse#corredores), **Automático** arruma o envio segundo as regras deles; escolha um corredor ou **Outra pasta** para decidir por si. |
 | **Prioridade** | **Normal**, **Expresso** ou **Noturno**, ver abaixo. |
 
 À direita, a **pré-visualização da etiqueta** mostra o envio tal como vai partir: a pasta, o peso total, as transportadoras e a prioridade. Clique em **Enviar 3 encomendas**, ou prima <kbd>Cmd</kbd> + <kbd>Enter</kbd> (<kbd>Ctrl</kbd> + <kbd>Enter</kbd>) no campo das ligações.
@@ -51,7 +51,7 @@ Uma ligação de pasta do MEGA, Google Drive, MediaFire ou Pixeldrain é uma **c
 
 ## Uma ligação já conhecida
 
-O Fret nunca transfere duas vezes a mesma coisa. Uma ligação já no cais ou já entregue, ou um ficheiro que já existe na pasta de destino, torna-se uma encomenda **Já no armazém**, na lista **Devoluções**. Nada é substituído.
+O Fret nunca transfere duas vezes a mesma coisa. Uma ligação já no cais ou já entregue, ou um ficheiro que já existe na pasta de destino, torna-se uma encomenda **Já no armazém**, na lista **Devoluções**. Nada é substituído. Um envio tirado do registo fica esquecido: as suas ligações podem ser enviadas de novo.
 
 Para a transferir de novo, elimine primeiro o ficheiro existente ou mude-lhe o nome, depois abra a encomenda e clique em **Devolver ao cais**.
 

@@ -206,7 +206,7 @@ const de: Dict = {
     },
     privacy: {
       h2: ['Alles bleibt bei Ihnen.', 'Fret spricht nur mit den Diensten, denen Sie es anvertrauen.'],
-      lead: 'Fret läuft auf Ihrem Rechner. Es sendet keine Statistiken und verlangt kein Konto bei uns: Es kontaktiert nur die Transporteure Ihrer Links.',
+      lead: 'Fret läuft auf Ihrem Rechner. Es sendet keine Statistiken und verlangt kein Konto bei uns: Es kontaktiert nur die Transporteure Ihrer Links und den Benachrichtigungsdienst, den Sie gegebenenfalls einrichten.',
       title: 'Register dessen, was Fret aufbewahrt',
       where: 'auf Ihrem Rechner',
       cols: ['Was', 'Wo', 'Wie'],
@@ -215,7 +215,7 @@ const de: Dict = {
         ['Ihre Schlüssel und Konten', 'dieselbe Datenbank', '<strong>Mit AES verschlüsselt.</strong> Der Schlüssel liegt in einer Datei, die nur Fret lesen kann.'],
         ['Ihr Passwort', 'dieselbe Datenbank, als Hash', '<strong>Nie im Klartext gespeichert:</strong> nur sein argon2id-Hash, aus dem es sich nicht zurückgewinnen lässt.'],
         ['Ihre Dateien', 'Ihr Download-Ordner', 'Dort zugestellt, wo Sie es gewählt haben, und nirgendwo sonst.'],
-        ['Was hinausgeht', 'zu den Transporteuren Ihrer Links', '<strong>Sonst nichts:</strong> keine Statistiken, keine Berichte, kein Opale-Konto.'],
+        ['Was hinausgeht', 'zu den Transporteuren Ihrer Links und zum Benachrichtigungsdienst, den Sie einrichten', '<strong>Sonst nichts:</strong> keine Statistiken, keine Berichte, kein Opale-Konto.'],
       ],
       facts: [
         ['Für andere Websites gesperrt', 'Eine in Ihrem Browser geöffnete Webseite kann Fret keine Befehle an Ihrer Stelle geben.'],
@@ -352,8 +352,9 @@ const de: Dict = {
       p: 'Die Rampe behält, was sich bewegt, das Lager, was angekommen ist. Zugestellte Sendungen wandern von selbst dorthin, und das Register lässt sich wie ein Logbuch durchsuchen.',
       points: [
         ['Das Register durchsuchen', 'ein Sendungs- oder Paketname, ein Link oder eine Nummer wie FR-0042'],
+        ['Gänge', 'benannte Ordner, deren Regeln Ihre Sendungen einsortieren, nach Endung, Transporteur oder Name'],
         ['Automatisches Einlagern', 'standardmäßig 24 Stunden nach dem letzten Paket, von 1 Stunde bis 7 Tage, oder nie'],
-        ['Der Bestand der Festplatte', 'der belegte und der freie Platz auf einen Blick'],
+        ['Bestand und Statistik', 'der freie Platz auf der Festplatte und Ihre Zustellungen im Zeitverlauf, nach Transporteur und nach Debrid-Dienst'],
       ],
       alt: 'Das Lager: das Register der eingelagerten Sendungen und das Etikett der ausgewählten',
     },
@@ -364,6 +365,7 @@ const de: Dict = {
         ['API-Tokens', 'in den Einstellungen erstellt und widerrufen, auf Wunsch eines pro Skript'],
         ['Ereignisstrom', 'jeder Schrittwechsel, sobald er geschieht'],
         ['Kommandozeile', 'fret add zum Versenden, fret status zum Verfolgen der Rampe'],
+        ['Benachrichtigungen', 'eine Nachricht, wenn eine Sendung abgeschlossen ist, per ntfy oder Webhook'],
       ],
       note: 'Die Kommandozeile spricht Englisch, wie die API.',
       aria: 'Beispiel für die Kommandozeile',
@@ -390,18 +392,19 @@ const de: Dict = {
         'Die Rampe: Tore, Prioritäten, Lademaß, Rampenzeiten, Downloads in Segmenten mit exakter Wiederaufnahme.',
         'Zwei Debrid-Dienste, AllDebrid und Real-Debrid, und acht Hoster, davon vier mit Ordnerlinks.',
         'Die Abholung per Click’n’Load und das Auspacken von ZIP-, RAR- und 7z-Archiven.',
-        'Das Lager: Einlagern zugestellter Sendungen, ein durchsuchbares Register, der Bestand der Festplatte.',
+        'Das Lager: Einlagern zugestellter Sendungen, ein durchsuchbares Register, das sich aufräumen lässt, der Bestand der Festplatte, die Statistik der Zustellungen.',
+        'Gänge: benannte Ordner (Filme, Serien, ISO…), deren Regeln die Sendungen einsortieren, nach Endung, Transporteur oder Name.',
+        'Benachrichtigungen, wenn eine Sendung abgeschlossen ist: ntfy, Webhook.',
         'Die Oberfläche in acht Sprachen, die in OpenAPI beschriebene REST-API, die Kommandozeile, das Docker-Image und die Programme.',
       ] },
-      { key: 'next', title: 'Als Nächstes', sub: 'Das Lager, weiter gedacht.', items: [
-        'Gänge: benannte Ziele (Filme, Serien, ISO…) mit Sortierregeln nach Endung, Transporteur oder Name, in der neuen Sendung gewählt.',
-        'Aufräumen des Registers: alte Einträge nach einer gewählten Frist vergessen.',
-        'Statistiken: Zustellungen im Zeitverlauf, nach Transporteur und nach Debrid-Dienst.',
+      { key: 'next', title: 'Als Nächstes', sub: 'Der Übertragungsmotor.', items: [
+        'Ein Prüfstand: langsame Verbindungen, Limits und Abbrüche nachgestellt, um jede Änderung am Motor zu messen.',
+        'Dynamische Segmentierung: Jede Verbindung bleibt bis zum letzten Byte beschäftigt.',
+        'Verbindungslimits, die Fret für jeden Hoster lernt, um nie mehr zu verlangen, als er zulässt.',
         'S.O.K Server: Fret meldet S.O.K Server, wenn eine Sendung zugestellt ist, damit es die Dateien sofort in Ihre Mediathek einsortiert.',
       ] },
       { key: 'later', title: 'Später', sub: 'Auf der Liste.', items: [
         'Mehr Transporteure und Debrid-Dienste.',
-        'Benachrichtigungen, wenn eine Sendung zugestellt ist oder scheitert: ntfy, Webhooks.',
         'Ein Import aus pyLoad: die Warteschlange und die Konten.',
       ] },
       { key: 'no', title: 'Nicht geplant', sub: 'Damit Fret einfach und sicher bleibt.', items: [
