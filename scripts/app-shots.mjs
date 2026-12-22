@@ -1,7 +1,7 @@
 // Takes the screenshots of the app shown on the Features page, in every language
 // of the site, dark and light: public/shots/<lang>/{new-shipment,parcel,warehouse}-{dark,light}.png.
 //
-//   node scripts/app-shots.mjs --fret ~/Documents/dev/fret [--langs fr,de] [--chrome <path>]
+//   node scripts/app-shots.mjs --fret ~/Documents/dev/Opale/fret [--langs fr,de] [--only new-shipment] [--chrome <path>]
 //
 // It needs a built Fret (make build in the Fret repository: bin/fret) and Google Chrome.
 // It sets up a demo scene, then removes everything it created:
@@ -22,12 +22,13 @@ const args = Object.fromEntries(
   process.argv.slice(2).reduce((out, a, i, all) => (a.startsWith('--') ? [...out, [a.slice(2), all[i + 1]]] : out), []),
 );
 if (!args.fret) {
-  console.error('Usage: node scripts/app-shots.mjs --fret <Fret repository> [--langs fr,de] [--chrome <path>]');
+  console.error('Usage: node scripts/app-shots.mjs --fret <Fret repository> [--langs fr,de] [--only parcel,warehouse,new-shipment] [--chrome <path>]');
   process.exit(1);
 }
 const FRET = resolve(args.fret.replace(/^~/, process.env.HOME), 'bin/fret');
 const CHROME = args.chrome || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const LANGS = (args.langs || 'en,fr,de,es,it,pl,pt,ru').split(',');
+const ONLY = (args.only || 'parcel,warehouse,new-shipment').split(',');
 const OUT = resolve(import.meta.dirname, '../public/shots');
 const FILES = 'http://files.localhost:8099';
 const APP = 'http://127.0.0.1:8090';
@@ -263,17 +264,21 @@ async function main() {
   };
 
   // The parcel in transit first, in every language, while its progress barely moves.
-  for (const lang of LANGS) {
-    mkdirSync(join(OUT, lang), { recursive: true });
-    await rename(lang);
-    for (const theme of ['dark', 'light']) await shoot(lang, theme, `/parcels/${parcelId}`, 'parcel');
+  for (const lang of LANGS) mkdirSync(join(OUT, lang), { recursive: true });
+  if (ONLY.includes('parcel')) {
+    for (const lang of LANGS) {
+      await rename(lang);
+      for (const theme of ['dark', 'light']) await shoot(lang, theme, `/parcels/${parcelId}`, 'parcel');
+    }
   }
+  // New shipment offers the aisles only when there are some. Set once every shipment has left.
+  await api('PUT', '/settings/aisles', { aisles: [{ name: 'Films', dir: 'video/films', extensions: ['mkv', 'mp4'] }] });
   for (const lang of LANGS) {
     await rename(lang);
     for (const theme of ['dark', 'light']) {
       checkDisk();
-      await shoot(lang, theme, '/warehouse', 'warehouse');
-      await shoot(lang, theme, '/shipments/new', 'new-shipment', async (tab) => {
+      if (ONLY.includes('warehouse')) await shoot(lang, theme, '/warehouse', 'warehouse');
+      if (ONLY.includes('new-shipment')) await shoot(lang, theme, '/shipments/new', 'new-shipment', async (tab) => {
         // Types the pasted text, then waits for the check of the links and the label.
         await tab.evaluate(`(() => { const t = document.querySelector('#links'); t.value = ${JSON.stringify(PASTED(DATA[lang].note))}; t.dispatchEvent(new Event('input', { bubbles: true })); t.blur(); return true; })()`);
         await sleep(2500);
