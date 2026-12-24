@@ -323,14 +323,14 @@ const pl: Dict = {
     },
     transit: {
       h2: ['Szesnaście segmentów równolegle.', 'Wznawianie co do bajtu.'],
-      p: 'Każda paczka podróżuje w kilku kawałkach naraz, jeśli przewoźnik na to pozwala. Zerwanie, restart czy awaria: wznawia dokładnie tam, gdzie się zatrzymała.',
+      p: 'Każda paczka podróżuje w kilku kawałkach naraz, jeśli przewoźnik na to pozwala. Zerwanie, restart czy awaria: wznawia dokładnie tam, gdzie się zatrzymała. Połączenie, które skończyło, przejmuje połowę największej pozostałej części.',
       points: [
         ['Milczący segment jest restartowany', 'gdy przez 60 sekund nic nie odbiera'],
         ['Kontrola przy odbiorze', 'rozmiar jest sprawdzany po dotarciu; niekompletna paczka wyrusza ponownie'],
         ['Nic nigdy nie jest nadpisywane', 'plik, który już istnieje, jest zgłaszany jako „Już w magazynie”'],
         ['Historia każdej paczki', 'każdy etap ostemplowany na odcinku, z godziną'],
       ],
-      alt: 'Strona paczki: cztery segmenty na żywo, historia przesyłki i ostemplowana etykieta',
+      alt: 'Strona paczki: segmenty wypełniające się na jednym pasku, historia przesyłki i ostemplowana etykieta',
     },
     unpacking: {
       h2: ['Otwarte przy ostatniej części.', 'Odłożone naraz.'],
@@ -367,6 +367,7 @@ const pl: Dict = {
         ['Strumień zdarzeń', 'każda zmiana etapu, w chwili, gdy następuje'],
         ['Wiersz poleceń', 'fret add, by wysłać, fret status, by śledzić rampę'],
         ['Powiadomienia', 'jedna wiadomość, gdy przesyłka się zakończy, przez ntfy lub webhook'],
+        ['S.O.K Server', 'powiadomiony o tym, co doręczono, od razu porządkuje to w Państwa bibliotece'],
       ],
       note: 'Wiersz poleceń mówi po angielsku, tak jak API.',
       aria: 'Przykład wiersza poleceń',
@@ -390,19 +391,15 @@ const pl: Dict = {
     lead: 'Dokąd zmierza Fret. To kierunek, nie obietnica terminów: pomysły i głosy są mile widziane w zgłoszeniach na GitHubie.',
     stages: [
       { key: 'now', title: 'Dostępne', sub: 'W Fret już dziś.', items: [
-        'Rampa: bramy, priorytety, skrajnia, godziny pracy rampy, pobieranie w segmentach z dokładnym wznawianiem.',
+        'Rampa: bramy, priorytety, skrajnia, godziny pracy rampy, pobieranie w segmentach, w którym każde połączenie pracuje do ostatniego bajtu, z dokładnym wznawianiem.',
+        'Limity połączeń poznawane dla każdego hostingu: Fret pracuje dalej z tymi, które są przyjmowane, i je zapamiętuje.',
         'Dwie usługi debrid, AllDebrid i Real-Debrid, oraz osiem hostingów, z czego cztery z linkami do folderów.',
         'Odbiór Click’n’Load i rozpakowywanie archiwów ZIP, RAR i 7z.',
         'Magazyn: odkładanie doręczonych przesyłek, rejestr do przeszukiwania i porządkowania, stan dysku, statystyki doręczeń.',
         'Alejki: nazwane foldery (Filmy, Seriale, ISO…), których reguły sortują przesyłki według rozszerzenia, przewoźnika lub nazwy.',
         'Powiadomienia, gdy przesyłka się zakończy: ntfy, webhook.',
+        'S.O.K Server: Fret powiadamia go o tym, co doręczono, a S.O.K od razu porządkuje to w Państwa bibliotece multimediów.',
         'Interfejs w ośmiu językach, REST API opisane w OpenAPI, wiersz poleceń, obraz Docker i programy.',
-      ] },
-      { key: 'next', title: 'Dalej', sub: 'Silnik transferu.', items: [
-        'Stanowisko testowe: odtworzone wolne połączenia, limity i przerwy, by mierzyć każdą zmianę silnika.',
-        'Dynamiczna segmentacja: każde połączenie pracuje do ostatniego bajtu.',
-        'Limity połączeń poznawane dla każdego hostingu, by nigdy nie żądać więcej, niż przyjmuje.',
-        'S.O.K Server: Fret powiadamia S.O.K Server, gdy przesyłka zostanie doręczona, by od razu uporządkował pliki w Państwa bibliotece multimediów.',
       ] },
       { key: 'later', title: 'Później', sub: 'Na liście.', items: [
         'Więcej przewoźników i usług debrid.',

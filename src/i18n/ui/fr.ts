@@ -322,14 +322,14 @@ const fr: Dict = {
     },
     transit: {
       h2: ['Seize segments en parallèle.', 'Une reprise à l’octet près.'],
-      p: 'Chaque colis voyage en plusieurs morceaux à la fois, quand le transporteur le permet. Une coupure, un redémarrage ou une panne : il reprend exactement où il s’était arrêté.',
+      p: 'Chaque colis voyage en plusieurs morceaux à la fois, quand le transporteur le permet. Une coupure, un redémarrage ou une panne : il reprend exactement où il s’était arrêté. Une connexion qui a fini prend la moitié du plus gros morceau restant.',
       points: [
         ['Un segment muet est relancé', 's’il ne reçoit rien pendant 60 secondes'],
         ['Contrôle à réception', 'la taille est vérifiée à l’arrivée ; un colis incomplet repart'],
         ['Jamais rien d’écrasé', 'un fichier déjà présent est signalé « Déjà en entrepôt »'],
         ['Un historique par colis', 'chaque étape tamponnée sur son talon, avec l’heure'],
       ],
-      alt: 'Page d’un colis : quatre segments en direct, l’historique de suivi et l’étiquette tamponnée',
+      alt: 'Page d’un colis : les segments qui se remplissent dans une seule barre, l’historique de suivi et l’étiquette tamponnée',
     },
     unpacking: {
       h2: ['Ouvert dès le dernier volume.', 'Rangé d’un seul coup.'],
@@ -366,6 +366,7 @@ const fr: Dict = {
         ['Flux d’événements', 'chaque changement d’étape, au moment où il arrive'],
         ['Ligne de commande', 'fret add pour expédier, fret status pour suivre le quai'],
         ['Notifications', 'un message quand un envoi est terminé, par ntfy ou un webhook'],
+        ['S.O.K Server', 'prévenu de ce qui est livré, il le range aussitôt dans votre médiathèque'],
       ],
       note: 'La ligne de commande parle anglais, comme l’API.',
       aria: 'Exemple de ligne de commande',
@@ -389,19 +390,15 @@ const fr: Dict = {
     lead: 'Où va Fret ensuite. C’est une direction, pas une promesse de dates : vos idées et vos votes sont les bienvenus dans les tickets GitHub.',
     stages: [
       { key: 'now', title: 'Disponible', sub: 'Dans Fret aujourd’hui.', items: [
-        'Le quai : portes, priorités, gabarit, horaires du quai, téléchargements en segments avec reprise exacte.',
+        'Le quai : portes, priorités, gabarit, horaires du quai, téléchargements en segments où chaque connexion reste occupée jusqu’au dernier octet, avec reprise exacte.',
+        'Les limites de connexions apprises pour chaque hébergeur : Fret continue avec ce qu’il accepte, et s’en souvient.',
         'Deux services de débridage, AllDebrid et Real-Debrid, et huit hébergeurs, dont quatre avec les liens de dossiers.',
         'La collecte Click’n’Load et le déballage des archives ZIP, RAR et 7z.',
         'L’entrepôt : le rangement des envois livrés, un registre où chercher et qui se nettoie, le stock du disque, les statistiques des livraisons.',
         'Les allées : des dossiers nommés (Films, Séries, ISO…) dont les règles rangent les envois, par extension, transporteur ou nom.',
         'Les notifications quand un envoi est terminé : ntfy, webhook.',
+        'S.O.K Server : Fret le prévient de ce qui est livré, et S.O.K le range aussitôt dans votre médiathèque.',
         'L’interface en huit langues, l’API REST décrite en OpenAPI, la ligne de commande, l’image Docker et les binaires.',
-      ] },
-      { key: 'next', title: 'Ensuite', sub: 'Le moteur de transfert.', items: [
-        'Un banc d’essai : connexions lentes, limites et coupures reproduites, pour mesurer chaque changement du moteur.',
-        'La segmentation dynamique : chaque connexion reste occupée jusqu’au dernier octet.',
-        'Les limites de connexions apprises pour chaque hébergeur, pour ne jamais demander plus qu’il n’accepte.',
-        'S.O.K Server: Fret prévient S.O.K Server quand un envoi est livré, pour qu’il range aussitôt les fichiers dans votre médiathèque.',
       ] },
       { key: 'later', title: 'Plus tard', sub: 'Sur la liste.', items: [
         'Plus de transporteurs et de services de débridage.',

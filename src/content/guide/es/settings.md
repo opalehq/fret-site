@@ -15,7 +15,7 @@ El **gálibo** es la velocidad máxima de todo el muelle, repartida entre las de
 ## Puertas del muelle
 
 - **Puertas del muelle**: cuántos paquetes viajan a la vez, de 1 a 12. Por defecto: 3.
-- **Segmentos por paquete**: en cuántos trozos se descarga a la vez un archivo grande, de 1 a 16. Por defecto: 4. Algunos servicios aceptan menos.
+- **Segmentos por paquete**: en cuántos trozos se descarga a la vez un archivo grande, de 1 a 16. Por defecto: 4. Algunos servicios aceptan menos: Fret sigue con las conexiones que aceptan.
 - **Muelle abierto**: desactivado, no sale nada, y los paquetes en tránsito vuelven al muelle conservando lo que han recibido.
 
 ## Horarios del muelle
@@ -45,6 +45,7 @@ Un mensaje por envío, cuando ya nada se mueve en él, desempaque incluido: entr
 
 - **ntfy**: instale la aplicación ntfy en su teléfono, suscríbase a un tema y escriba el mismo en **Tema**. En un servidor público, quien conozca el tema lee sus mensajes: elija un nombre imposible de adivinar.
 - **Webhook**: una dirección que recibe el resultado, para sus propias herramientas.
+- **S.O.K Server**: su dirección y su **Clave de clasificación**, creada en S.O.K en «Clasificación automática». Lo entregado se ordena entonces al instante en su biblioteca.
 
 Guarde y haga clic en **Enviar una prueba** para comprobar que llega.
 

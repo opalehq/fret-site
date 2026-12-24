@@ -322,14 +322,14 @@ const de: Dict = {
     },
     transit: {
       h2: ['Sechzehn Segmente gleichzeitig.', 'Wiederaufnahme aufs Byte genau.'],
-      p: 'Jedes Paket reist in mehreren Stücken zugleich, wenn der Transporteur es erlaubt. Ein Abbruch, ein Neustart oder ein Absturz: Es setzt genau dort wieder an, wo es stehen blieb.',
+      p: 'Jedes Paket reist in mehreren Stücken zugleich, wenn der Transporteur es erlaubt. Ein Abbruch, ein Neustart oder ein Absturz: Es setzt genau dort wieder an, wo es stehen blieb. Eine Verbindung, die fertig ist, übernimmt die Hälfte des größten verbleibenden Stücks.',
       points: [
         ['Ein stummes Segment wird neu gestartet', 'wenn es 60 Sekunden lang nichts empfängt'],
         ['Eingangskontrolle', 'die Größe wird bei der Ankunft geprüft; ein unvollständiges Paket fährt erneut los'],
         ['Nie etwas überschrieben', 'eine bereits vorhandene Datei wird als „Schon im Lager“ gemeldet'],
         ['Ein Verlauf für jedes Paket', 'jeder Schritt auf seinem Abschnitt gestempelt, mit der Uhrzeit'],
       ],
-      alt: 'Seite eines Pakets: vier Segmente live, der Sendungsverlauf und das gestempelte Etikett',
+      alt: 'Seite eines Pakets: die Segmente, die sich in einem Balken füllen, der Sendungsverlauf und das gestempelte Etikett',
     },
     unpacking: {
       h2: ['Beim letzten Teil geöffnet.', 'Auf einmal eingelagert.'],
@@ -366,6 +366,7 @@ const de: Dict = {
         ['Ereignisstrom', 'jeder Schrittwechsel, sobald er geschieht'],
         ['Kommandozeile', 'fret add zum Versenden, fret status zum Verfolgen der Rampe'],
         ['Benachrichtigungen', 'eine Nachricht, wenn eine Sendung abgeschlossen ist, per ntfy oder Webhook'],
+        ['S.O.K Server', 'erfährt, was zugestellt wurde, und sortiert es sofort in Ihre Mediathek ein'],
       ],
       note: 'Die Kommandozeile spricht Englisch, wie die API.',
       aria: 'Beispiel für die Kommandozeile',
@@ -389,19 +390,15 @@ const de: Dict = {
     lead: 'Wohin Fret als Nächstes geht. Es ist eine Richtung, kein Terminversprechen: Ihre Ideen und Stimmen sind in den GitHub-Issues willkommen.',
     stages: [
       { key: 'now', title: 'Verfügbar', sub: 'Heute in Fret.', items: [
-        'Die Rampe: Tore, Prioritäten, Lademaß, Rampenzeiten, Downloads in Segmenten mit exakter Wiederaufnahme.',
+        'Die Rampe: Tore, Prioritäten, Lademaß, Rampenzeiten, Downloads in Segmenten, bei denen jede Verbindung bis zum letzten Byte beschäftigt bleibt, mit exakter Wiederaufnahme.',
+        'Verbindungslimits, die Fret für jeden Hoster lernt: Es macht mit dem weiter, was er zulässt, und merkt es sich.',
         'Zwei Debrid-Dienste, AllDebrid und Real-Debrid, und acht Hoster, davon vier mit Ordnerlinks.',
         'Die Abholung per Click’n’Load und das Auspacken von ZIP-, RAR- und 7z-Archiven.',
         'Das Lager: Einlagern zugestellter Sendungen, ein durchsuchbares Register, das sich aufräumen lässt, der Bestand der Festplatte, die Statistik der Zustellungen.',
         'Gänge: benannte Ordner (Filme, Serien, ISO…), deren Regeln die Sendungen einsortieren, nach Endung, Transporteur oder Name.',
         'Benachrichtigungen, wenn eine Sendung abgeschlossen ist: ntfy, Webhook.',
+        'S.O.K Server: Fret meldet ihm, was zugestellt wurde, und S.O.K sortiert es sofort in Ihre Mediathek ein.',
         'Die Oberfläche in acht Sprachen, die in OpenAPI beschriebene REST-API, die Kommandozeile, das Docker-Image und die Programme.',
-      ] },
-      { key: 'next', title: 'Als Nächstes', sub: 'Der Übertragungsmotor.', items: [
-        'Ein Prüfstand: langsame Verbindungen, Limits und Abbrüche nachgestellt, um jede Änderung am Motor zu messen.',
-        'Dynamische Segmentierung: Jede Verbindung bleibt bis zum letzten Byte beschäftigt.',
-        'Verbindungslimits, die Fret für jeden Hoster lernt, um nie mehr zu verlangen, als er zulässt.',
-        'S.O.K Server: Fret meldet S.O.K Server, wenn eine Sendung zugestellt ist, damit es die Dateien sofort in Ihre Mediathek einsortiert.',
       ] },
       { key: 'later', title: 'Später', sub: 'Auf der Liste.', items: [
         'Mehr Transporteure und Debrid-Dienste.',

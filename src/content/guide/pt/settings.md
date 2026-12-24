@@ -15,7 +15,7 @@ O **gabarito** é a velocidade máxima de todo o cais, repartida entre as transf
 ## Portas do cais
 
 - **Portas do cais**: quantas encomendas viajam ao mesmo tempo, de 1 a 12. Predefinição: 3.
-- **Segmentos por encomenda**: em quantos pedaços um ficheiro grande é transferido ao mesmo tempo, de 1 a 16. Predefinição: 4. Alguns serviços aceitam menos.
+- **Segmentos por encomenda**: em quantos pedaços um ficheiro grande é transferido ao mesmo tempo, de 1 a 16. Predefinição: 4. Alguns serviços aceitam menos: o Fret continua com as ligações que eles aceitam.
 - **Cais aberto**: desativado, nada parte, e as encomendas em trânsito voltam ao cais mantendo o que receberam.
 
 ## Horário do cais
@@ -45,6 +45,7 @@ Uma mensagem por envio, quando já nada se mexe nele, desembalagem incluída: en
 
 - **ntfy**: instale a aplicação ntfy no telemóvel, subscreva um tópico e escreva o mesmo em **Tópico**. Num servidor público, quem souber o tópico lê as suas mensagens: escolha um nome impossível de adivinhar.
 - **Webhook**: um endereço que recebe o resultado, para as suas próprias ferramentas.
+- **S.O.K Server**: o seu endereço e a sua **Chave de organização**, criada no S.O.K em «Organização automática». O que é entregue fica logo arrumado na sua biblioteca.
 
 Guarde e clique em **Enviar um teste** para verificar que chega.
 

@@ -326,14 +326,14 @@ const en = {
     },
     transit: {
       h2: ['Sixteen segments in parallel.', 'A resume to the byte.'],
-      p: 'Each parcel travels in several pieces at once, when the carrier allows it. A cut, a restart or a crash: it resumes exactly where it stopped.',
+      p: 'Each parcel travels in several pieces at once, when the carrier allows it. A cut, a restart or a crash: it resumes exactly where it stopped. A connection that has finished takes over half of the largest part left.',
       points: [
         ['A silent segment is restarted', 'when it receives nothing for 60 seconds'],
         ['Inspection on arrival', 'the size is checked on arrival; an incomplete parcel leaves again'],
         ['Nothing ever overwritten', 'a file already there is reported “Already in the warehouse”'],
         ['A history for each parcel', 'each step stamped on its stub, with the time'],
       ],
-      alt: 'Page of a parcel: four live segments, the tracking history and the stamped label',
+      alt: 'Page of a parcel: the segments filling up in one bar, the tracking history and the stamped label',
     },
     unpacking: {
       h2: ['Opened at the last volume.', 'Stored all at once.'],
@@ -370,6 +370,7 @@ const en = {
         ['Event stream', 'each change of step, as it happens'],
         ['Command line', 'fret add to ship, fret status to follow the dock'],
         ['Notifications', 'one message when a shipment is over, through ntfy or a webhook'],
+        ['S.O.K Server', 'told what was delivered, it files it into your library at once'],
       ],
       note: 'The command line speaks English, like the API.',
       aria: 'Example of the command line',
@@ -393,19 +394,15 @@ const en = {
     lead: 'Where Fret goes next. It is a direction, not a promise of dates: your ideas and votes are welcome in the GitHub issues.',
     stages: [
       { key: 'now', title: 'Available', sub: 'In Fret today.', items: [
-        'The dock: doors, priorities, gauge, dock hours, segmented downloads with exact resume.',
+        'The dock: doors, priorities, gauge, dock hours, segmented downloads where every connection stays busy to the last byte, with exact resume.',
+        'Connection limits learned for each host: Fret goes on with what it accepts, and remembers it.',
         'Two debrid services, AllDebrid and Real-Debrid, and eight hosters, four of them with folder links.',
         'Click’n’Load collection and the unpacking of ZIP, RAR and 7z archives.',
         'The warehouse: storing delivered shipments, a register to search and clean up, the stock of the disk, statistics of the deliveries.',
         'Aisles: named folders (Films, Series, ISO…) whose rules sort the shipments, by extension, carrier or name.',
         'Notifications when a shipment is over: ntfy, webhook.',
+        'S.O.K Server: Fret tells it what was delivered, and S.O.K files it into your media library at once.',
         'The interface in eight languages, the REST API described in OpenAPI, the command line, the Docker image and the binaries.',
-      ] },
-      { key: 'next', title: 'Next', sub: 'The transfer engine.', items: [
-        'A test bench: slow connections, limits and cuts reproduced, to measure every change to the engine.',
-        'Dynamic segmentation: every connection stays busy until the last byte.',
-        'Connection limits learned for each host, so that Fret never asks for more than it accepts.',
-        'S.O.K Server: Fret tells S.O.K Server when a shipment is delivered, so that it files the files into your media library at once.',
       ] },
       { key: 'later', title: 'Later', sub: 'On the list.', items: [
         'More carriers and debrid services.',

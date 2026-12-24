@@ -15,7 +15,7 @@ The **gauge** is the top speed of the whole dock, shared between the downloads. 
 ## Dock doors
 
 - **Dock doors**: how many parcels travel at the same time, from 1 to 12. Default: 3.
-- **Segments per parcel**: in how many pieces a large file downloads at once, from 1 to 16. Default: 4. Some services accept fewer.
+- **Segments per parcel**: in how many pieces a large file downloads at once, from 1 to 16. Default: 4. Some services accept fewer: Fret goes on with the connections they accept.
 - **Dock open**: off, nothing leaves, and the parcels in transit go back to the dock keeping what they received.
 
 ## Dock hours
@@ -45,6 +45,7 @@ One message per shipment, once nothing moves in it any more, unpacking included:
 
 - **ntfy**: install the ntfy app on your phone, subscribe to a topic, and type the same one in **Topic**. On a public server, anyone who knows the topic reads your messages: choose a name nobody can guess.
 - **Webhook**: an address that receives the result, for your own tools.
+- **S.O.K Server**: its address and its **Sort key**, created in S.O.K under “Automatic sorting”. What is delivered is then filed into your library at once.
 
 Save, then click **Send a test** to check that it arrives.
 

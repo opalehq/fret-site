@@ -322,14 +322,14 @@ const it: Dict = {
     },
     transit: {
       h2: ['Sedici segmenti in parallelo.', 'Una ripresa al byte.'],
-      p: 'Ogni pacco viaggia in più pezzi insieme, quando il vettore lo consente. Un’interruzione, un riavvio o un crash: riprende esattamente da dove si era fermato.',
+      p: 'Ogni pacco viaggia in più pezzi insieme, quando il vettore lo consente. Un’interruzione, un riavvio o un crash: riprende esattamente da dove si era fermato. Una connessione che ha finito prende metà del pezzo più grande rimasto.',
       points: [
         ['Un segmento muto viene riavviato', 'quando non riceve nulla per 60 secondi'],
         ['Controllo all’arrivo', 'la dimensione viene verificata all’arrivo; un pacco incompleto riparte'],
         ['Mai niente sovrascritto', 'un file già presente viene segnalato «Già in magazzino»'],
         ['Uno storico per ogni pacco', 'ogni tappa timbrata sul suo tagliando, con l’ora'],
       ],
-      alt: 'Pagina di un pacco: quattro segmenti in diretta, lo storico del tracciamento e l’etichetta timbrata',
+      alt: 'Pagina di un pacco: i segmenti che si riempiono in un’unica barra, lo storico del tracciamento e l’etichetta timbrata',
     },
     unpacking: {
       h2: ['Aperto all’ultimo volume.', 'Riposto in una volta.'],
@@ -366,6 +366,7 @@ const it: Dict = {
         ['Flusso di eventi', 'ogni cambio di tappa, nel momento in cui avviene'],
         ['Riga di comando', 'fret add per spedire, fret status per seguire la banchina'],
         ['Notifiche', 'un messaggio quando una spedizione è conclusa, tramite ntfy o un webhook'],
+        ['S.O.K Server', 'avvisato di ciò che è consegnato, lo ordina subito nella Sua libreria multimediale'],
       ],
       note: 'La riga di comando parla inglese, come l’API.',
       aria: 'Esempio della riga di comando',
@@ -389,19 +390,15 @@ const it: Dict = {
     lead: 'Dove va Fret. È una direzione, non una promessa di date: le Sue idee e i Suoi voti sono benvenuti nelle issue di GitHub.',
     stages: [
       { key: 'now', title: 'Disponibile', sub: 'In Fret oggi.', items: [
-        'La banchina: porte, priorità, sagoma, orari della banchina, download in segmenti con ripresa esatta.',
+        'La banchina: porte, priorità, sagoma, orari della banchina, download in segmenti in cui ogni connessione resta occupata fino all’ultimo byte, con ripresa esatta.',
+        'Limiti di connessione appresi per ogni hoster: Fret continua con quelle che accetta e se ne ricorda.',
         'Due servizi debrid, AllDebrid e Real-Debrid, e otto hoster, quattro dei quali con link di cartelle.',
         'Il ritiro Click’n’Load e lo spacchettamento degli archivi ZIP, RAR e 7z.',
         'Il magazzino: archiviazione delle spedizioni consegnate, un registro in cui cercare e che si ripulisce, lo stato del disco, le statistiche delle consegne.',
         'Corsie: cartelle con un nome (Film, Serie, ISO…) le cui regole smistano le spedizioni, per estensione, vettore o nome.',
         'Notifiche quando una spedizione è conclusa: ntfy, webhook.',
+        'S.O.K Server: Fret lo avvisa di ciò che è consegnato, e S.O.K lo ordina subito nella Sua libreria multimediale.',
         'L’interfaccia in otto lingue, l’API REST descritta in OpenAPI, la riga di comando, l’immagine Docker e i programmi.',
-      ] },
-      { key: 'next', title: 'Dopo', sub: 'Il motore di trasferimento.', items: [
-        'Un banco di prova: connessioni lente, limiti e interruzioni riprodotti, per misurare ogni modifica del motore.',
-        'Segmentazione dinamica: ogni connessione resta occupata fino all’ultimo byte.',
-        'Limiti di connessione appresi per ogni hoster, per non chiedere mai più di quanto accetta.',
-        'S.O.K Server: Fret avvisa S.O.K Server quando una spedizione è consegnata, così che ordini subito i file nella Sua libreria multimediale.',
       ] },
       { key: 'later', title: 'Più avanti', sub: 'Nella lista.', items: [
         'Altri vettori e servizi debrid.',

@@ -15,7 +15,7 @@ La **sagoma** è la velocità massima di tutta la banchina, divisa tra i downloa
 ## Porte della banchina
 
 - **Porte della banchina**: quanti pacchi viaggiano allo stesso tempo, da 1 a 12. Predefinito: 3.
-- **Segmenti per pacco**: in quanti pezzi un file grande viene scaricato insieme, da 1 a 16. Predefinito: 4. Alcuni servizi ne accettano meno.
+- **Segmenti per pacco**: in quanti pezzi un file grande viene scaricato insieme, da 1 a 16. Predefinito: 4. Alcuni servizi ne accettano meno: Fret continua con le connessioni che accettano.
 - **Banchina aperta**: disattivata, non parte nulla, e i pacchi in transito tornano in banchina conservando ciò che hanno ricevuto.
 
 ## Orari della banchina
@@ -45,6 +45,7 @@ Un messaggio per spedizione, quando non vi si muove più nulla, spacchettamento 
 
 - **ntfy**: installi l’app ntfy sul telefono, si iscriva a un argomento e scriva lo stesso in **Argomento**. Su un server pubblico, chi conosce l’argomento legge i Suoi messaggi: scelga un nome impossibile da indovinare.
 - **Webhook**: un indirizzo che riceve il risultato, per i Suoi strumenti.
+- **S.O.K Server**: il suo indirizzo e la sua **Chiave di ordinamento**, creata in S.O.K in “Ordinamento automatico”. Ciò che viene consegnato è così ordinato subito nella Sua libreria.
 
 Salvi, poi clicchi su **Invia una prova** per verificare che arrivi.
 

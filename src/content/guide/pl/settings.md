@@ -15,7 +15,7 @@ Ustawienia otwiera się kołem zębatym w prawym górnym rogu. Każda zmiana dzi
 ## Bramy rampy
 
 - **Bramy rampy**: ile paczek podróżuje jednocześnie, od 1 do 12. Domyślnie: 3.
-- **Segmenty na paczkę**: na ile kawałków naraz pobierany jest duży plik, od 1 do 16. Domyślnie: 4. Niektóre usługi przyjmują mniej.
+- **Segmenty na paczkę**: na ile kawałków naraz pobierany jest duży plik, od 1 do 16. Domyślnie: 4. Niektóre usługi przyjmują mniej: Fret pracuje dalej z połączeniami, które przyjmują.
 - **Rampa otwarta**: wyłączona, nic nie wyjeżdża, a paczki w drodze wracają na rampę, zachowując to, co odebrały.
 
 ## Godziny pracy rampy
@@ -45,6 +45,7 @@ Jedna wiadomość na przesyłkę, gdy nic się już w niej nie rusza, łącznie 
 
 - **ntfy**: należy zainstalować aplikację ntfy na telefonie, zasubskrybować temat i wpisać ten sam w polu **Temat**. Na publicznym serwerze każdy, kto zna temat, czyta wiadomości: najlepiej wybrać nazwę nie do odgadnięcia.
 - **Webhook**: adres, który otrzymuje wynik, dla własnych narzędzi.
+- **S.O.K Server**: jego adres i **Klucz sortowania**, utworzony w S.O.K w sekcji „Automatyczne sortowanie”. To, co doręczono, trafia wtedy od razu do Państwa biblioteki.
 
 Po zapisaniu przycisk **Wyślij test** pozwala sprawdzić, czy wiadomość dociera.
 

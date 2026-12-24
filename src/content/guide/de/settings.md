@@ -15,7 +15,7 @@ Das **Lademaß** ist das Höchsttempo der ganzen Rampe, aufgeteilt auf die Downl
 ## Rampentore
 
 - **Rampentore**: wie viele Pakete gleichzeitig reisen, von 1 bis 12. Standard: 3.
-- **Segmente pro Paket**: in wie vielen Stücken eine große Datei gleichzeitig herunterlädt, von 1 bis 16. Standard: 4. Manche Dienste nehmen weniger an.
+- **Segmente pro Paket**: in wie vielen Stücken eine große Datei gleichzeitig herunterlädt, von 1 bis 16. Standard: 4. Manche Dienste nehmen weniger an: Fret macht mit den Verbindungen weiter, die sie zulassen.
 - **Rampe offen**: aus, fährt nichts ab, und die Pakete unterwegs gehen zurück an die Rampe und behalten, was sie empfangen haben.
 
 ## Rampenzeiten
@@ -45,6 +45,7 @@ Eine Nachricht pro Sendung, sobald sich darin nichts mehr bewegt, Auspacken inbe
 
 - **ntfy**: Installieren Sie die ntfy-App auf Ihrem Smartphone, abonnieren Sie ein Thema und geben Sie dasselbe unter **Thema** ein. Auf einem öffentlichen Server liest jeder mit, der das Thema kennt: Wählen Sie einen Namen, den niemand errät.
 - **Webhook**: eine Adresse, die das Ergebnis erhält, für Ihre eigenen Werkzeuge.
+- **S.O.K Server**: seine Adresse und sein **Sortierschlüssel**, den Sie in S.O.K unter „Automatische Sortierung“ erstellen. Was zugestellt wird, landet dann sofort in Ihrer Mediathek.
 
 Speichern Sie, dann klicken Sie auf **Test senden**, um zu prüfen, ob sie ankommt.
 

@@ -15,7 +15,7 @@ Le **gabarit** est la vitesse maximale de tout le quai, partagée entre les tél
 ## Portes de quai
 
 - **Portes de quai** : combien de colis voyagent en même temps, de 1 à 12. Par défaut : 3.
-- **Segments par colis** : en combien de morceaux un gros fichier se télécharge à la fois, de 1 à 16. Par défaut : 4. Certains services en acceptent moins.
+- **Segments par colis** : en combien de morceaux un gros fichier se télécharge à la fois, de 1 à 16. Par défaut : 4. Certains services en acceptent moins : Fret continue avec les connexions qu'ils acceptent.
 - **Quai ouvert** : éteint, rien ne part, et les colis en transit reviennent à quai en gardant ce qu'ils ont reçu.
 
 ## Horaires du quai
@@ -45,6 +45,7 @@ Un message par envoi, quand plus rien n'y bouge, déballage compris : livré, ou
 
 - **ntfy** : installez l'application ntfy sur votre téléphone, abonnez-vous à un sujet, et tapez le même dans **Sujet**. Sur un serveur public, quiconque connaît le sujet lit vos messages : choisissez un nom impossible à deviner.
 - **Webhook** : une adresse qui reçoit le résultat, pour vos propres outils.
+- **S.O.K Server** : son adresse et sa **Clé de tri**, créée dans S.O.K sous « Tri automatique ». Ce qui est livré est alors rangé aussitôt dans votre médiathèque.
 
 Enregistrez, puis cliquez sur **Envoyer un test** pour vérifier qu'il arrive.
 
