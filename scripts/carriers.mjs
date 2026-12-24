@@ -1,7 +1,7 @@
 // Reads the carriers of Fret from Fret itself and writes src/data/carriers.json, the list the
 // menu, the footer, the home page and the Carriers page count from.
 //
-//   node scripts/carriers.mjs --fret ~/Documents/dev/fret
+//   node scripts/carriers.mjs --fret ~/Documents/dev/Opale/fret
 //
 // It starts the built Fret (bin/fret, make build in its repository) for a moment, on :8091,
 // without a password and with its data in a temporary folder, reads GET /api/v1/carriers
