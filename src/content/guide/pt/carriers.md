@@ -11,6 +11,8 @@ O Fret vai buscar os seus ficheiros a dois tipos de serviços:
 
 Qualquer outra ligação `http` ou `https` é transferida tal como está, como **ligação direta**. O ecrã **Transportadoras** mostra-as todas, com o estado das suas contas.
 
+Os torrents e a usenet passam pelo **seu próprio cliente**, como o qBittorrent ou o SABnzbd: ver [Torrents e usenet](/pt/guide/torrents-usenet).
+
 ## Como o Fret escolhe a rota
 
 Quando uma encomenda parte, o Fret tenta por esta ordem:

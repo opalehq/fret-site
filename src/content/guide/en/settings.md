@@ -1,7 +1,7 @@
 ---
 title: Settings
 description: Every setting of Fret in plain words. Everything applies without a restart.
-order: 8
+order: 9
 ---
 
 Open the settings with the gear, at the top right. Everything you change applies **without restarting Fret**. When a section has a save button, click it.
@@ -17,6 +17,7 @@ The **gauge** is the top speed of the whole dock, shared between the downloads. 
 - **Dock doors**: how many parcels travel at the same time, from 1 to 12. Default: 3.
 - **Segments per parcel**: in how many pieces a large file downloads at once, from 1 to 16. Default: 4. Some services accept fewer: Fret goes on with the connections they accept.
 - **Dock open**: off, nothing leaves, and the parcels in transit go back to the dock keeping what they received.
+- **Torrents carried by**: your forwarder or your torrent client, when both are connected. Each shipment can choose otherwise. See [Torrents and usenet](/guide/torrents-usenet).
 
 ## Dock hours
 

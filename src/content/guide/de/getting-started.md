@@ -77,5 +77,6 @@ Wenn alle Pakete einer Sendung zugestellt sind, verlässt die Sendung die Rampe 
 - [Dateien versenden](/de/guide/shipping): alles, was eine neue Sendung erlaubt, Prioritäten und Ordnerlinks inklusive.
 - [Transporteure und Konten](/de/guide/carriers): wie Fret für jede Datei die beste Route wählt.
 - [Aus dem Browser senden](/de/guide/browser): mit einem Klick von einer Website versenden.
+- [Torrents und Usenet](/de/guide/torrents-usenet): qBittorrent, Transmission, SABnzbd oder NZBGet verbinden.
 
 <div class="more"><b>Mehr erfahren</b><p>Die technische Dokumentation (auf Englisch), für Details und erweiterte Einstellungen: <a href="https://opalehq.github.io/fret/guide/installation/">Ausführliche Installation</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Konfiguration</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">systemd-Dienst</a></p></div>

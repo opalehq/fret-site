@@ -77,5 +77,6 @@ Quando todas as encomendas de um envio estão entregues, o envio deixa o cais e 
 - [Enviar ficheiros](/pt/guide/shipping): tudo o que um novo envio permite, incluindo prioridades e ligações de pastas.
 - [Transportadoras e contas](/pt/guide/carriers): como o Fret escolhe a melhor rota para cada ficheiro.
 - [Enviar a partir do navegador](/pt/guide/browser): enviar com um clique a partir de um site.
+- [Torrents e usenet](/pt/guide/torrents-usenet): ligar o qBittorrent, o Transmission, o SABnzbd ou o NZBGet.
 
 <div class="more"><b>Para saber mais</b><p>A documentação técnica (em inglês), para os detalhes e as definições avançadas: <a href="https://opalehq.github.io/fret/guide/installation/">Instalação detalhada</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuração</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">Serviço systemd</a></p></div>

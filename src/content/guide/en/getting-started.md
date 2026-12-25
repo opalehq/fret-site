@@ -77,5 +77,6 @@ When all the parcels of a shipment are delivered, the shipment leaves the dock f
 - [Shipping files](/guide/shipping): everything a new shipment allows, priorities and folder links included.
 - [Carriers and accounts](/guide/carriers): how Fret picks the best route for each file.
 - [Sending from the browser](/guide/browser): ship in one click from a website.
+- [Torrents and usenet](/guide/torrents-usenet): connect qBittorrent, Transmission, SABnzbd or NZBGet.
 
 <div class="more"><b>Go further</b><p>The technical documentation, for the details and the advanced settings: <a href="https://opalehq.github.io/fret/guide/installation/">Detailed installation</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuration</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">systemd service</a></p></div>

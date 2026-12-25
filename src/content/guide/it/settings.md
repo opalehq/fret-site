@@ -1,7 +1,7 @@
 ---
 title: Impostazioni
 description: Tutte le impostazioni di Fret in parole semplici. Tutto si applica senza riavvio.
-order: 8
+order: 9
 ---
 
 Apra le impostazioni con l’ingranaggio, in alto a destra. Tutto ciò che cambia si applica **senza riavviare Fret**. Se una sezione ha un pulsante per salvare, clicchi su di esso.
@@ -17,6 +17,7 @@ La **sagoma** è la velocità massima di tutta la banchina, divisa tra i downloa
 - **Porte della banchina**: quanti pacchi viaggiano allo stesso tempo, da 1 a 12. Predefinito: 3.
 - **Segmenti per pacco**: in quanti pezzi un file grande viene scaricato insieme, da 1 a 16. Predefinito: 4. Alcuni servizi ne accettano meno: Fret continua con le connessioni che accettano.
 - **Banchina aperta**: disattivata, non parte nulla, e i pacchi in transito tornano in banchina conservando ciò che hanno ricevuto.
+- **Torrent affidati al**: il Suo spedizioniere o il Suo client torrent, quando sono collegati entrambi. Ogni spedizione può scegliere diversamente. Vedi [Torrent e usenet](/it/guide/torrents-usenet).
 
 ## Orari della banchina
 

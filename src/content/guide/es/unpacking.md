@@ -1,7 +1,7 @@
 ---
 title: Desempaquetado
 description: Archivos comprimidos que se abren solos, contraseñas, y qué hacer cuando falla.
-order: 6
+order: 7
 ---
 
 Cuando un paquete entregado es un archivo comprimido, Fret lo **desempaqueta** en la misma carpeta, en cuanto han llegado todos sus volúmenes. El paquete pasa entonces a la lista **Desempaquetado** del muelle.
@@ -15,6 +15,8 @@ Cuando un paquete entregado es un archivo comprimido, Fret lo **desempaqueta** e
 | 7z | `nombre.7z`, o en volúmenes `nombre.7z.001`, `nombre.7z.002`… | Sí |
 
 Un archivo en varios volúmenes se desempaqueta una sola vez, desde el primero, cuando **todos** sus volúmenes se han entregado. Primero se abre fuera de la vista, en una carpeta oculta, y luego se coloca de una vez: nunca verá un archivo extraído a medias.
+
+Los archivos comprimidos **que contiene un torrent** también se desempaquetan, cada uno en su propia carpeta, una vez guardado el torrent. El torrent sigue entero en su cliente y se sigue compartiendo.
 
 ## Contraseñas
 

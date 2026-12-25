@@ -1,11 +1,11 @@
 ---
 // The carriers: the four routes as filters, a search by name or domain, and
-// two calm tables (forwarders, hosters). Built from src/data/carriers.ts, read from
+// calm tables (forwarders, hosters, clients). Built from src/data/carriers.ts, read from
 // Fret itself (scripts/carriers.mjs). Each route has its anchor (#debrid, #premium,
 // #free, #direct) for the links of the menu and the footer. Mockup: transporteurs.html.
 import Layout from '../layouts/BaseLayout.astro';
 import PageHead from '../components/ui/PageHead.astro';
-import { FORWARDERS, HOSTERS, COUNTS } from '../data/carriers';
+import { FORWARDERS, HOSTERS, CLIENTS, COUNTS } from '../data/carriers';
 import { langOf } from '../i18n/config';
 import { t } from '../i18n';
 import '../styles/carriers.css';
@@ -19,6 +19,7 @@ const data = {
   forwarders: FORWARDERS.map((f) => ({ n: f.name, dom: f.domains.join(' · '), all: f.domains.join(' '), acc: f.key === 'token' ? text.token : text.key })),
   // Past three domains, the first one and "and its aliases"; the search still finds them all.
   hosters: HOSTERS.map((h) => ({ n: h.name, dom: h.domains.length > 3 ? `${h.domains[0]} ${text.andAliases}` : h.domains.join(' · '), all: h.domains.join(' '), prem: h.premium ? text.premium[h.premium] : '', free: h.free, why: h.why ? text.why[h.why] : '', dir: h.folders })),
+  clients: CLIENTS.map((c) => ({ n: c.name, all: c.kind, v: text.fromVersion.replace('{v}', c.version), carries: text.carries[c.kind] })),
   t: text,
 };
 ---
@@ -53,6 +54,8 @@ const data = {
     const f = D.forwarders.filter(hit), h = D.hosters.filter(hit).filter((x) => (route === 'premium' ? x.prem : route === 'free' ? x.free >= 0 : true));
     if ((route === 'all' || route === 'debrid') && f.length) html += table(T.forwarders, f.length, T.colsForwarders, f.map((x) => `<tr><td><b>${esc(x.n)}</b><small>${esc(x.dom)}</small></td><td data-l="${esc(T.colsForwarders[1])}">${no(x.acc)}</td><td data-l="${esc(T.colsForwarders[2])}">${no(T.opens)}</td></tr>`).join(''));
     if (['all', 'premium', 'free'].includes(route) && h.length) html += table(T.hosters, h.length, T.colsHosters, h.map((x) => `<tr><td><b>${esc(x.n)}</b><small>${esc(x.dom)}</small></td><td data-l="${esc(T.colsHosters[1])}">${x.prem ? yes(x.prem) : no(T.no)}</td><td data-l="${esc(T.colsHosters[2])}">${freeCell(x)}</td><td data-l="${esc(T.colsHosters[3])}">${x.dir ? yes(T.yes) : no(T.no)}</td></tr>`).join(''));
+    const c = D.clients.filter(hit);
+    if (route === 'all' && c.length) html += table(T.clients, c.length, T.colsClients, c.map((x) => `<tr><td><b>${esc(x.n)}</b></td><td data-l="${esc(T.colsClients[1])}">${no(x.v)}</td><td data-l="${esc(T.colsClients[2])}">${no(x.carries)}</td></tr>`).join(''));
     if ((route === 'all' || route === 'direct') && (!q || 'http https'.includes(q) || T.direct.toLowerCase().includes(q))) html += table(T.direct, '', null, `<tr><td><b>${esc(T.otherLink)}</b><small>http:// · https://</small></td><td data-l="${esc(T.how)}">${no(T.otherHow)}</td></tr>`);
     document.getElementById('list').innerHTML = html || `<div class="empty">${T.empty.replace('{q}', esc(q))}</div>`;
   };

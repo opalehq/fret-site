@@ -1,7 +1,7 @@
 ---
 title: Ajustes
 description: Todos los ajustes de Fret en palabras sencillas. Todo se aplica sin reiniciar.
-order: 8
+order: 9
 ---
 
 Abra los ajustes con el engranaje, arriba a la derecha. Todo lo que cambie se aplica **sin reiniciar Fret**. Si una sección tiene un botón para guardar, haga clic en él.
@@ -17,6 +17,7 @@ El **gálibo** es la velocidad máxima de todo el muelle, repartida entre las de
 - **Puertas del muelle**: cuántos paquetes viajan a la vez, de 1 a 12. Por defecto: 3.
 - **Segmentos por paquete**: en cuántos trozos se descarga a la vez un archivo grande, de 1 a 16. Por defecto: 4. Algunos servicios aceptan menos: Fret sigue con las conexiones que aceptan.
 - **Muelle abierto**: desactivado, no sale nada, y los paquetes en tránsito vuelven al muelle conservando lo que han recibido.
+- **Torrents confiados al**: su transitario o su cliente de torrents, cuando ambos están conectados. Cada envío puede elegir otra cosa. Ver [Torrents y usenet](/es/guide/torrents-usenet).
 
 ## Horarios del muelle
 

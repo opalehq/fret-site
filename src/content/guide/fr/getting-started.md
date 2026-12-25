@@ -77,5 +77,6 @@ Quand tous les colis d'un envoi sont livrés, l'envoi quitte le quai pour l'**En
 - [Expédier des fichiers](/fr/guide/shipping) : tout ce que permet un nouvel envoi, priorités et liens de dossiers compris.
 - [Transporteurs et comptes](/fr/guide/carriers) : comment Fret choisit la meilleure route pour chaque fichier.
 - [Envoyer depuis le navigateur](/fr/guide/browser) : expédier en un clic depuis un site.
+- [Torrents et usenet](/fr/guide/torrents-usenet) : connecter qBittorrent, Transmission, SABnzbd ou NZBGet.
 
 <div class="more"><b>Pour aller plus loin</b><p>La documentation technique, pour les détails et les réglages avancés : <a href="https://opalehq.github.io/fret/guide/installation/">Installation détaillée</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuration</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">Service systemd</a></p></div>

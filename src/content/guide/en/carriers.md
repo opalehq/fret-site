@@ -11,6 +11,8 @@ Fret fetches your files from two kinds of services:
 
 Any other `http` or `https` link is downloaded as is, as a **direct link**. The **Carriers** screen shows them all, with the state of your accounts.
 
+Torrents and usenet go through **your own client**, such as qBittorrent or SABnzbd: see [Torrents and usenet](/guide/torrents-usenet).
+
 ## How Fret picks the route
 
 When a parcel leaves, Fret tries in this order:

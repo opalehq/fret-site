@@ -1,7 +1,7 @@
 ---
 title: Les réglages
 description: Chaque réglage de Fret expliqué simplement. Tout s'applique sans redémarrer.
-order: 8
+order: 9
 ---
 
 Ouvrez les réglages avec la roue dentée, en haut à droite. Tout ce que vous changez s'applique **sans redémarrer Fret**. Quand une section a un bouton d'enregistrement, cliquez dessus.
@@ -17,6 +17,7 @@ Le **gabarit** est la vitesse maximale de tout le quai, partagée entre les tél
 - **Portes de quai** : combien de colis voyagent en même temps, de 1 à 12. Par défaut : 3.
 - **Segments par colis** : en combien de morceaux un gros fichier se télécharge à la fois, de 1 à 16. Par défaut : 4. Certains services en acceptent moins : Fret continue avec les connexions qu'ils acceptent.
 - **Quai ouvert** : éteint, rien ne part, et les colis en transit reviennent à quai en gardant ce qu'ils ont reçu.
+- **Torrents confiés au** : votre transitaire ou votre client torrent, quand les deux sont connectés. Chaque envoi peut choisir autrement. Voir [Torrents et usenet](/fr/guide/torrents-usenet).
 
 ## Horaires du quai
 

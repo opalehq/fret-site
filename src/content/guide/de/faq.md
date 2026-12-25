@@ -1,7 +1,7 @@
 ---
 title: Fragen und Problemlösung
 description: Antworten auf häufige Fragen, und was zu tun ist, wenn ein Paket nicht abfährt oder nicht ankommt.
-order: 9
+order: 10
 ---
 
 ## Allgemein
@@ -14,9 +14,13 @@ Ja. Fret ist freie Software, sein Code ist offen, unter der Lizenz AGPL-3.0. Es 
 
 Nein. Ohne einen nutzt Fret Ihre Premium-Konten, den Gratismodus der Hoster oder den direkten Link. Mit AllDebrid oder Real-Debrid öffnet es zusätzlich alle Hoster Ihres Abonnements.
 
-### Kann Fret Torrents oder Captchas?
+### Kann Fret Torrents und Usenet?
 
-Nein. Fret ist für direkte Downloads gemacht: Torrents und Magnet-Links sind nicht geplant, und es löst keine Captchas. Ein Hoster, der eines verlangt, wie Rapidgator im Gratismodus, läuft über ein Konto oder einen Spediteur.
+Ja, mit dem Client, den Sie schon nutzen: qBittorrent oder Transmission für Torrents, SABnzbd oder NZBGet für das Usenet. Fret übergibt ihm den Download, verfolgt ihn und lagert das Ergebnis ein. Auch AllDebrid und Real-Debrid können Torrents befördern. Siehe [Torrents und Usenet](/de/guide/torrents-usenet).
+
+### Löst Fret Captchas?
+
+Nein. Ein Hoster, der eines verlangt, wie Rapidgator im Gratismodus, läuft über ein Konto oder einen Spediteur.
 
 ### Können mehrere Personen es nutzen?
 
@@ -42,6 +46,7 @@ Fret erkennt jedes Problem und handelt von selbst, wenn es kann. Öffnen Sie das
 | **An der Rampe zurückgehalten**, Passwort | Der Link ist geschützt. | Löschen Sie das Paket und versenden Sie den Link erneut mit dem richtigen Passwort. |
 | **An der Rampe zurückgehalten**, nur für Abonnenten | Die Datei braucht ein Premium-Konto. | Fügen Sie ein Konto oder einen Spediteur hinzu, dann **Freigeben**. |
 | **An der Rampe zurückgehalten**, Schlüssel abgelehnt oder Kontingent | Ihr Konto wurde abgelehnt. | Fret hat die anderen Routen schon probiert. Korrigieren Sie das Konto unter **Transporteure**, dann **Freigeben**. |
+| **An der Rampe zurückgehalten**, Dateien des Clients nicht sichtbar | Fret hat keinen Zugriff auf den Ordner, in den der Client lädt. | Fügen Sie diesen Ordner unter **Ordnerzuordnung** auf dem Blatt des Clients in **Transporteure** hinzu, dann **Freigeben**. |
 | **Beschädigtes Paket** | Die Größe stimmt bei der Ankunft nicht. | **Zurück zur Rampe** lädt es erneut herunter, von vorn. |
 | **Schon im Lager** | Die Datei existiert bereits. | Nichts wurde überschrieben. Um sie erneut herunterzuladen, löschen oder benennen Sie die alte um, dann **Zurück zur Rampe**. |
 

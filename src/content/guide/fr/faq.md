@@ -1,7 +1,7 @@
 ---
 title: Questions et dépannage
 description: Les réponses aux questions fréquentes, et que faire quand un colis ne part pas ou n'arrive pas.
-order: 9
+order: 10
 ---
 
 ## Général
@@ -14,9 +14,13 @@ Oui. Fret est libre et son code est ouvert, sous licence AGPL-3.0. Il n'y a ni v
 
 Non. Sans lui, Fret passe par vos comptes premium, le mode gratuit des hébergeurs ou le lien direct. Avec AllDebrid ou Real-Debrid, il ouvre en plus tous les hébergeurs de votre abonnement.
 
-### Fret gère-t-il les torrents ou les captchas ?
+### Fret gère-t-il les torrents et usenet ?
 
-Non. Fret se consacre aux téléchargements directs : les torrents et les liens magnet ne sont pas prévus, et il ne résout pas les captchas. Un hébergeur qui en demande, comme Rapidgator en mode gratuit, passe par un compte ou un transitaire.
+Oui, avec le client que vous utilisez déjà : qBittorrent ou Transmission pour les torrents, SABnzbd ou NZBGet pour usenet. Fret lui confie le téléchargement, le suit et range le résultat. AllDebrid et Real-Debrid peuvent aussi transporter les torrents. Voir [Torrents et usenet](/fr/guide/torrents-usenet).
+
+### Fret résout-il les captchas ?
+
+Non. Un hébergeur qui en demande, comme Rapidgator en mode gratuit, passe par un compte ou un transitaire.
 
 ### Plusieurs personnes peuvent-elles l'utiliser ?
 
@@ -42,6 +46,7 @@ Fret reconnaît chaque problème et réagit seul quand il le peut. Ouvrez le col
 | **Bloqué au quai**, mot de passe | Le lien est protégé. | Supprimez le colis et expédiez le lien de nouveau avec le bon mot de passe. |
 | **Bloqué au quai**, réservé aux abonnés | Le fichier demande un compte premium. | Ajoutez un compte ou un transitaire, puis **Débloquer**. |
 | **Bloqué au quai**, clé refusée ou quota | Votre compte a été refusé. | Fret a déjà essayé les autres routes. Corrigez le compte dans **Transporteurs**, puis **Débloquer**. |
+| **Bloqué au quai**, fichiers du client invisibles | Fret n'a pas accès au dossier où le client télécharge. | Ajoutez ce dossier sous **Correspondance des dossiers**, sur la fiche du client dans **Transporteurs**, puis **Débloquer**. |
 | **Colis endommagé** | La taille ne correspond pas à l'arrivée. | **Renvoyer au quai** le télécharge de nouveau, depuis le début. |
 | **Déjà en entrepôt** | Le fichier existe déjà. | Rien n'a été écrasé. Pour le retélécharger, supprimez ou renommez l'ancien, puis **Renvoyer au quai**. |
 

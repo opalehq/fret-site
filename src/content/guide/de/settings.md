@@ -1,7 +1,7 @@
 ---
 title: Einstellungen
 description: Alle Einstellungen von Fret in einfachen Worten. Alles gilt ohne Neustart.
-order: 8
+order: 9
 ---
 
 Öffnen Sie die Einstellungen mit dem Zahnrad oben rechts. Alles, was Sie ändern, gilt, **ohne Fret neu zu starten**. Hat ein Abschnitt eine Schaltfläche zum Speichern, klicken Sie darauf.
@@ -17,6 +17,7 @@ Das **Lademaß** ist das Höchsttempo der ganzen Rampe, aufgeteilt auf die Downl
 - **Rampentore**: wie viele Pakete gleichzeitig reisen, von 1 bis 12. Standard: 3.
 - **Segmente pro Paket**: in wie vielen Stücken eine große Datei gleichzeitig herunterlädt, von 1 bis 16. Standard: 4. Manche Dienste nehmen weniger an: Fret macht mit den Verbindungen weiter, die sie zulassen.
 - **Rampe offen**: aus, fährt nichts ab, und die Pakete unterwegs gehen zurück an die Rampe und behalten, was sie empfangen haben.
+- **Torrents übernimmt**: Ihr Spediteur oder Ihr Torrent-Client, wenn beide verbunden sind. Jede Sendung kann anders wählen. Siehe [Torrents und Usenet](/de/guide/torrents-usenet).
 
 ## Rampenzeiten
 

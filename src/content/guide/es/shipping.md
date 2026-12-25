@@ -10,11 +10,13 @@ Un **envío** agrupa enlaces que viajan juntos: misma carpeta, misma prioridad, 
 
 Pegue sus enlaces en **Enlaces por enviar**. El campo acepta cualquier texto:
 
-- cada enlace `http` o `https` se convierte en un paquete, en el orden del texto;
+- cada enlace `http` o `https`, y cada magnet, se convierte en un paquete, en el orden del texto;
 - un enlace pegado dos veces solo cuenta una vez;
 - el resto (palabras, otros tipos de enlaces) se ignora, y Fret indica cuántos fragmentos ha dejado fuera.
 
 Un envío puede contener hasta 1000 enlaces.
+
+Para añadir un torrent o una descarga de usenet a partir de un archivo, haga clic en **Añadir un .torrent o un .nzb**, o suéltelo en la página. Ver [Torrents y usenet](/es/guide/torrents-usenet).
 
 ## La comprobación antes de la salida
 

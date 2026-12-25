@@ -1,7 +1,7 @@
 ---
 title: L'entrepôt
 description: Où arrivent vos fichiers, comment les envois y sont rangés, et comment les retrouver.
-order: 7
+order: 8
 ---
 
 L'**entrepôt**, c'est deux choses :

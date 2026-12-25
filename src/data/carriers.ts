@@ -48,6 +48,15 @@ export const HOSTERS: Hoster[] = data.hosters
   }) as Hoster)
   .sort((a, b) => Number(!a.premium) - Number(!b.premium));
 
+/** The torrent and usenet clients Fret drives, with the oldest version it accepts
+ *  (docs/use/torrents-usenet.md in the Fret repository). */
+export const CLIENTS: { name: string; version: string; kind: 'torrent' | 'usenet' }[] = [
+  { name: 'qBittorrent', version: '5.0', kind: 'torrent' },
+  { name: 'Transmission', version: '4.0.1', kind: 'torrent' },
+  { name: 'SABnzbd', version: '4.0', kind: 'usenet' },
+  { name: 'NZBGet', version: '24.3', kind: 'usenet' },
+];
+
 /** The four routes of the menu, with their counts. */
 export const COUNTS = {
   forwarders: FORWARDERS.length,

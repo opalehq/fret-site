@@ -10,11 +10,13 @@ Eine **Sendung** fasst Links zusammen, die gemeinsam reisen: derselbe Ordner, di
 
 Fügen Sie Ihre Links in **Zu versendende Links** ein. Das Feld nimmt jeden Text an:
 
-- jeder `http`- oder `https`-Link wird zu einem Paket, in der Reihenfolge des Textes;
+- jeder `http`- oder `https`-Link und jeder Magnet-Link wird zu einem Paket, in der Reihenfolge des Textes;
 - ein doppelt eingefügter Link zählt nur einmal;
 - der Rest (Wörter, andere Arten von Links) wird ignoriert, und Fret sagt, wie viele Fragmente es weggelassen hat.
 
 Eine Sendung kann bis zu 1.000 Links enthalten.
+
+Um einen Torrent oder einen Usenet-Download aus einer Datei hinzuzufügen, klicken Sie auf **.torrent oder .nzb hinzufügen**, oder ziehen Sie sie auf die Seite. Siehe [Torrents und Usenet](/de/guide/torrents-usenet).
 
 ## Die Prüfung vor der Abfahrt
 

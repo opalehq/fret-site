@@ -1,7 +1,7 @@
 ---
 title: The warehouse
 description: Where your files arrive, how shipments are stored, and how to find them again.
-order: 7
+order: 8
 ---
 
 The **warehouse** is two things:

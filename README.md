@@ -10,7 +10,7 @@ It is a static site built with [Astro](https://astro.build) and [Tailwind CSS](h
 | --- | --- |
 | `/` | Home: the label that travels, the live dock, the routes, privacy, installation, questions |
 | `/features` | Every step of the journey, with screenshots of the app |
-| `/carriers` | The forwarders and hosters Fret supports, by route |
+| `/carriers` | The forwarders and hosters Fret supports, by route, and the torrent and usenet clients it drives |
 | `/download` | The Docker image and the Linux binaries |
 | `/roadmap` | What comes next |
 | `/releases` | Every published version |
@@ -94,8 +94,8 @@ Content in Markdown...
 
 Three things on the site come from Fret itself. They are not read at build time, because Fret cannot run on Vercel: run these commands after each version of Fret, with a built Fret (`make build` in its repository), then commit the result.
 
-- **The carriers**: `pnpm carriers --fret ~/path/to/fret` starts Fret for a moment and writes `src/data/carriers.json` from `GET /api/v1/carriers`. A few facts only the interface of the app knows (no free mode for Rapidgator, the quota per IP address of MEGA…) are the `NOTES` of `src/data/carriers.ts`: keep them in step with the app. The home page and the roadmap name some counts in words ("eight hosters"): read them again when a service is added.
-- **The screenshots**: `pnpm shots --fret ~/path/to/fret` sets up a demo scene and takes the three screens of the Features page in every language, dark and light, into `public/shots/<lang>/`. It needs Google Chrome and macOS (images are resized with `sips`). Fret really writes what it downloads: the scene writes about 3 GB in a temporary folder, deleted at the end, and the script stops below 8 GB free.
+- **The carriers**: `pnpm carriers --fret ~/path/to/fret` starts Fret for a moment and writes `src/data/carriers.json` from `GET /api/v1/carriers`. A few facts only the interface of the app knows (no free mode for Rapidgator, the quota per IP address of MEGA…) are the `NOTES` of `src/data/carriers.ts`: keep them in step with the app, like the torrent and usenet clients (`CLIENTS`, same file). The home page and the roadmap name some counts in words ("eight hosters"): read them again when a service is added.
+- **The screenshots**: `pnpm shots --fret ~/path/to/fret` sets up a demo scene and takes the four screens of the Features page in every language, dark and light, into `public/shots/<lang>/`. It needs Google Chrome and macOS (images are resized with `sips`). Fret really writes what it downloads: the scene writes about 3 GB in a temporary folder, deleted at the end, and the script stops below 8 GB free. `--only new-shipment,client` writes nothing.
 - **The release data**: `src/lib/release.js` calls the GitHub API at build time for the versions of `opalehq/fret` and their archives. Redeploy the site after each release. If GitHub cannot be reached, the links lead to the releases page: the site never shows a version number it has not read.
 
 ## Share image

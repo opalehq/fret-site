@@ -1,7 +1,7 @@
 ---
 title: Das Lager
 description: Wo Ihre Dateien ankommen, wie Sendungen eingelagert werden und wie Sie sie wiederfinden.
-order: 7
+order: 8
 ---
 
 Das **Lager** ist zweierlei:

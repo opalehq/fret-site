@@ -11,6 +11,8 @@ Fret holt Ihre Dateien bei zwei Arten von Diensten:
 
 Jeder andere `http`- oder `https`-Link wird so heruntergeladen, wie er ist, als **direkter Link**. Der Bildschirm **Transporteure** zeigt sie alle, mit dem Zustand Ihrer Konten.
 
+Torrents und Usenet laufen über **Ihren eigenen Client**, etwa qBittorrent oder SABnzbd: siehe [Torrents und Usenet](/de/guide/torrents-usenet).
+
 ## Wie Fret die Route wählt
 
 Wenn ein Paket abfährt, probiert Fret in dieser Reihenfolge:

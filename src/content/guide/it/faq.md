@@ -1,7 +1,7 @@
 ---
 title: Domande e risoluzione dei problemi
 description: Risposte alle domande frequenti, e cosa fare quando un pacco non parte o non arriva.
-order: 9
+order: 10
 ---
 
 ## In generale
@@ -14,9 +14,13 @@ Sì. Fret è software libero, il suo codice è aperto, con licenza AGPL-3.0. Non
 
 No. Senza, Fret passa dai Suoi account premium, dalla modalità gratuita degli hoster o dal link diretto. Con AllDebrid o Real-Debrid, apre in più tutti gli hoster del Suo abbonamento.
 
-### Fret gestisce torrent o captcha?
+### Fret gestisce i torrent e usenet?
 
-No. Fret si occupa di download diretti: torrent e link magnet non sono previsti, e non risolve i captcha. Un hoster che ne chiede uno, come Rapidgator in modalità gratuita, passa da un account o da uno spedizioniere.
+Sì, con il client che usa già: qBittorrent o Transmission per i torrent, SABnzbd o NZBGet per usenet. Fret gli affida il download, lo segue e ripone il risultato. Anche AllDebrid e Real-Debrid possono trasportare i torrent. Vedi [Torrent e usenet](/it/guide/torrents-usenet).
+
+### Fret risolve i captcha?
+
+No. Un hoster che ne chiede uno, come Rapidgator in modalità gratuita, passa da un account o da uno spedizioniere.
 
 ### Possono usarlo più persone?
 
@@ -42,6 +46,7 @@ Fret riconosce ogni problema e agisce da solo quando può. Apra il pacco: il suo
 | **Trattenuto in banchina**, password | Il link è protetto. | Elimini il pacco e spedisca di nuovo il link con la password giusta. |
 | **Trattenuto in banchina**, solo abbonati | Il file richiede un account premium. | Aggiunga un account o uno spedizioniere, poi **Sblocca**. |
 | **Trattenuto in banchina**, chiave rifiutata o quota | Il Suo account è stato rifiutato. | Fret ha già provato gli altri percorsi. Corregga l’account in **Vettori**, poi **Sblocca**. |
+| **Trattenuto in banchina**, file del client non visibili | Fret non ha accesso alla cartella in cui scarica il client. | Aggiunga questa cartella sotto **Corrispondenza delle cartelle**, nella scheda del client in **Vettori**, poi **Sblocca**. |
 | **Pacco danneggiato** | La dimensione non corrisponde all’arrivo. | **Rimanda in banchina** lo scarica di nuovo, dall’inizio. |
 | **Già in magazzino** | Il file esiste già. | Niente è stato sovrascritto. Per scaricarlo di nuovo, elimini o rinomini quello vecchio, poi **Rimanda in banchina**. |
 

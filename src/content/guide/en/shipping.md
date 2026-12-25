@@ -10,11 +10,13 @@ A **shipment** groups links that travel together: same folder, same priority, sa
 
 Paste your links into **Links to ship**. The field accepts any text:
 
-- every `http` or `https` link becomes a parcel, in the order of the text;
+- every `http` or `https` link, and every magnet, becomes a parcel, in the order of the text;
 - a link pasted twice counts only once;
 - the rest (words, other kinds of links) is ignored, and Fret says how many fragments it left out.
 
 A shipment can hold up to 1,000 links.
+
+To add a torrent or a usenet download from a file, click **Add a .torrent or .nzb**, or drop it on the page. See [Torrents and usenet](/guide/torrents-usenet).
 
 ## The check before departure
 

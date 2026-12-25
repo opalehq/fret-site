@@ -1,7 +1,7 @@
 ---
 title: Le déballage
 description: Les archives ouvertes toutes seules, les mots de passe, et que faire quand ça échoue.
-order: 6
+order: 7
 ---
 
 Quand un colis livré est une archive, Fret la **déballe** dans le même dossier, dès que tous ses volumes sont arrivés. Le colis passe alors dans la liste **Déballé** du quai.
@@ -15,6 +15,8 @@ Quand un colis livré est une archive, Fret la **déballe** dans le même dossie
 | 7z | `nom.7z`, ou en volumes `nom.7z.001`, `nom.7z.002`… | Oui |
 
 Une archive en plusieurs volumes est déballée une seule fois, à partir du premier, quand **tous** ses volumes sont livrés. Elle est d'abord ouverte à l'abri, dans un dossier caché, puis posée d'un seul coup : vous ne voyez jamais de fichier à moitié extrait.
+
+Les archives **contenues dans un torrent** sont déballées aussi, chacune dans son propre dossier, une fois le torrent rangé. Le torrent reste entier dans votre client et continue d'être partagé.
 
 ## Les mots de passe
 

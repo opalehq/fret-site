@@ -1,7 +1,7 @@
 ---
 title: Spacchettamento
 description: Archivi che si aprono da soli, password, e cosa fare quando fallisce.
-order: 6
+order: 7
 ---
 
 Quando un pacco consegnato è un archivio, Fret lo **spacchetta** nella stessa cartella, appena tutti i suoi volumi sono arrivati. Il pacco passa allora nella lista **Spacchettato** della banchina.
@@ -15,6 +15,8 @@ Quando un pacco consegnato è un archivio, Fret lo **spacchetta** nella stessa c
 | 7z | `nome.7z`, o in volumi `nome.7z.001`, `nome.7z.002`… | Sì |
 
 Un archivio in più volumi viene spacchettato una sola volta, dal primo, quando **tutti** i suoi volumi sono consegnati. Prima viene aperto al riparo dalla vista, in una cartella nascosta, poi depositato in una volta: non vedrà mai un file estratto a metà.
+
+Anche gli archivi **contenuti in un torrent** vengono spacchettati, ciascuno nella propria cartella, una volta riposto il torrent. Il torrent resta intero nel Suo client e continua a essere condiviso.
 
 ## Password
 

@@ -77,5 +77,6 @@ Gdy wszystkie paczki przesyłki zostaną doręczone, przesyłka opuszcza rampę 
 - [Wysyłanie plików](/pl/guide/shipping): wszystko, na co pozwala nowa przesyłka, łącznie z priorytetami i linkami do folderów.
 - [Przewoźnicy i konta](/pl/guide/carriers): jak Fret wybiera najlepszą trasę dla każdego pliku.
 - [Wysyłanie z przeglądarki](/pl/guide/browser): wysyłka jednym kliknięciem ze strony internetowej.
+- [Torrenty i usenet](/pl/guide/torrents-usenet): połączenie qBittorrent, Transmission, SABnzbd lub NZBGet.
 
 <div class="more"><b>Więcej informacji</b><p>Dokumentacja techniczna (po angielsku), ze szczegółami i ustawieniami zaawansowanymi: <a href="https://opalehq.github.io/fret/guide/installation/">Szczegółowa instalacja</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Konfiguracja</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">Usługa systemd</a></p></div>

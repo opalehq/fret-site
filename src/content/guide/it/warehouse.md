@@ -1,7 +1,7 @@
 ---
 title: Il magazzino
 description: Dove arrivano i Suoi file, come vengono archiviate le spedizioni e come ritrovarle.
-order: 7
+order: 8
 ---
 
 Il **magazzino** è due cose:

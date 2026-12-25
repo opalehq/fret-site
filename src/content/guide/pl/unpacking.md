@@ -1,7 +1,7 @@
 ---
 title: Rozpakowywanie
 description: Archiwa otwierane automatycznie, hasła i co zrobić, gdy coś się nie uda.
-order: 6
+order: 7
 ---
 
 Gdy doręczona paczka jest archiwum, Fret je **rozpakowuje** w tym samym folderze, gdy tylko dotrą wszystkie jego części. Paczka przechodzi wtedy na listę **Rozpakowana** na rampie.
@@ -15,6 +15,8 @@ Gdy doręczona paczka jest archiwum, Fret je **rozpakowuje** w tym samym folderz
 | 7z | `nazwa.7z` lub w częściach `nazwa.7z.001`, `nazwa.7z.002`… | Tak |
 
 Archiwum wieloczęściowe jest rozpakowywane raz, od pierwszej części, gdy **wszystkie** jego części zostaną doręczone. Najpierw otwiera się je z dala od oczu, w ukrytym folderze, a potem odkłada naraz: nigdy nie widać pliku wypakowanego do połowy.
+
+Archiwa **wewnątrz torrenta** też są rozpakowywane, każde we własnym folderze, gdy torrent trafi do magazynu. Torrent pozostaje w kliencie w całości i jest dalej udostępniany.
 
 ## Hasła
 

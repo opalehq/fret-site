@@ -1,7 +1,7 @@
 ---
 title: Magazyn
 description: Gdzie trafiają pliki, jak przesyłki są odkładane i jak je odnaleźć.
-order: 7
+order: 8
 ---
 
 **Magazyn** to dwie rzeczy:

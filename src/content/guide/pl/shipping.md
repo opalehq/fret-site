@@ -10,11 +10,13 @@ order: 2
 
 Proszę wkleić linki w pole **Linki do wysłania**. Pole przyjmuje dowolny tekst:
 
-- każdy link `http` lub `https` staje się paczką, w kolejności tekstu;
+- każdy link `http` lub `https` i każdy link magnet staje się paczką, w kolejności tekstu;
 - link wklejony dwa razy liczy się tylko raz;
 - reszta (słowa, inne rodzaje linków) jest pomijana, a Fret podaje, ile fragmentów pominął.
 
 Przesyłka może zawierać do 1000 linków.
+
+Aby dodać torrent lub pobieranie z usenetu z pliku, proszę kliknąć **Dodaj .torrent lub .nzb** albo upuścić plik na stronę. Patrz [Torrenty i usenet](/pl/guide/torrents-usenet).
 
 ## Sprawdzenie przed wysyłką
 

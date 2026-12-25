@@ -77,5 +77,6 @@ Quando tutti i pacchi di una spedizione sono consegnati, la spedizione lascia la
 - [Spedire file](/it/guide/shipping): tutto ciò che consente una nuova spedizione, priorità e link di cartelle compresi.
 - [Vettori e account](/it/guide/carriers): come Fret sceglie il percorso migliore per ogni file.
 - [Inviare dal browser](/it/guide/browser): spedire con un clic da un sito web.
+- [Torrent e usenet](/it/guide/torrents-usenet): collegare qBittorrent, Transmission, SABnzbd o NZBGet.
 
 <div class="more"><b>Per saperne di più</b><p>La documentazione tecnica (in inglese), per i dettagli e le impostazioni avanzate: <a href="https://opalehq.github.io/fret/guide/installation/">Installazione dettagliata</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configurazione</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">Servizio systemd</a></p></div>

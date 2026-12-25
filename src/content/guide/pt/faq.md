@@ -1,7 +1,7 @@
 ---
 title: Perguntas e resolução de problemas
 description: Respostas às perguntas frequentes, e o que fazer quando uma encomenda não parte ou não chega.
-order: 9
+order: 10
 ---
 
 ## Geral
@@ -14,9 +14,13 @@ Sim. O Fret é software livre, o seu código é aberto, sob a licença AGPL-3.0.
 
 Não. Sem ele, o Fret passa pelas suas contas premium, pelo modo gratuito dos serviços de alojamento ou pela ligação direta. Com o AllDebrid ou o Real-Debrid, abre também todos os serviços de alojamento da sua subscrição.
 
-### O Fret trata torrents ou captchas?
+### O Fret trata torrents e usenet?
 
-Não. O Fret dedica-se às transferências diretas: torrents e ligações magnet não estão previstos, e não resolve captchas. Um serviço que peça um, como o Rapidgator em modo gratuito, passa por uma conta ou um transitário.
+Sim, com o cliente que já utiliza: qBittorrent ou Transmission para os torrents, SABnzbd ou NZBGet para a usenet. O Fret confia-lhe a transferência, acompanha-a e arruma o resultado. O AllDebrid e o Real-Debrid também podem transportar torrents. Ver [Torrents e usenet](/pt/guide/torrents-usenet).
+
+### O Fret resolve captchas?
+
+Não. Um serviço que peça um, como o Rapidgator em modo gratuito, passa por uma conta ou um transitário.
 
 ### Várias pessoas podem usá-lo?
 
@@ -42,6 +46,7 @@ O Fret reconhece cada problema e age sozinho quando pode. Abra a encomenda: o se
 | **Retida no cais**, palavra-passe | A ligação está protegida. | Elimine a encomenda e envie a ligação de novo com a palavra-passe certa. |
 | **Retida no cais**, só para assinantes | O ficheiro precisa de uma conta premium. | Adicione uma conta ou um transitário, e depois **Libertar**. |
 | **Retida no cais**, chave recusada ou quota | A sua conta foi recusada. | O Fret já tentou as outras rotas. Corrija a conta em **Transportadoras**, e depois **Libertar**. |
+| **Retida no cais**, ficheiros do cliente não visíveis | O Fret não tem acesso à pasta para onde o cliente transfere. | Adicione essa pasta em **Correspondência de pastas**, na ficha do cliente em **Transportadoras**, e depois **Libertar**. |
 | **Encomenda danificada** | O tamanho não corresponde à chegada. | **Devolver ao cais** transfere-a de novo, desde o início. |
 | **Já no armazém** | O ficheiro já existe. | Nada foi substituído. Para o transferir de novo, elimine o antigo ou mude-lhe o nome, e depois **Devolver ao cais**. |
 

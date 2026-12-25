@@ -1,7 +1,7 @@
 ---
 title: El almacén
 description: Dónde llegan sus archivos, cómo se guardan los envíos y cómo encontrarlos.
-order: 7
+order: 8
 ---
 
 El **almacén** son dos cosas:

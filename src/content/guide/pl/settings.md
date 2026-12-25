@@ -1,7 +1,7 @@
 ---
 title: Ustawienia
 description: Wszystkie ustawienia Fret prostymi słowami. Wszystko działa bez restartu.
-order: 8
+order: 9
 ---
 
 Ustawienia otwiera się kołem zębatym w prawym górnym rogu. Każda zmiana działa **bez ponownego uruchamiania Fret**. Jeśli sekcja ma przycisk zapisu, należy go kliknąć.
@@ -17,6 +17,7 @@ Ustawienia otwiera się kołem zębatym w prawym górnym rogu. Każda zmiana dzi
 - **Bramy rampy**: ile paczek podróżuje jednocześnie, od 1 do 12. Domyślnie: 3.
 - **Segmenty na paczkę**: na ile kawałków naraz pobierany jest duży plik, od 1 do 16. Domyślnie: 4. Niektóre usługi przyjmują mniej: Fret pracuje dalej z połączeniami, które przyjmują.
 - **Rampa otwarta**: wyłączona, nic nie wyjeżdża, a paczki w drodze wracają na rampę, zachowując to, co odebrały.
+- **Torrenty przewozi**: spedytor lub klient torrent, gdy oba są połączone. Każda przesyłka może wybrać inaczej. Patrz [Torrenty i usenet](/pl/guide/torrents-usenet).
 
 ## Godziny pracy rampy
 

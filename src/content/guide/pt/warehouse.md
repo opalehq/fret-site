@@ -1,7 +1,7 @@
 ---
 title: O armazém
 description: Onde chegam os seus ficheiros, como os envios são arrumados e como os reencontrar.
-order: 7
+order: 8
 ---
 
 O **armazém** são duas coisas:

@@ -1,7 +1,7 @@
 ---
 title: Desembalagem
 description: Arquivos que se abrem sozinhos, palavras-passe, e o que fazer quando falha.
-order: 6
+order: 7
 ---
 
 Quando uma encomenda entregue é um arquivo, o Fret **desembala-o** na mesma pasta, assim que todos os volumes chegam. A encomenda passa então para a lista **Desembalada** do cais.
@@ -15,6 +15,8 @@ Quando uma encomenda entregue é um arquivo, o Fret **desembala-o** na mesma pas
 | 7z | `nome.7z`, ou em volumes `nome.7z.001`, `nome.7z.002`… | Sim |
 
 Um arquivo em vários volumes é desembalado uma só vez, a partir do primeiro, quando **todos** os volumes estão entregues. Primeiro é aberto longe da vista, numa pasta oculta, e depois colocado de uma vez: nunca vê um ficheiro extraído a meio.
+
+Os arquivos **dentro de um torrent** também são desembalados, cada um na sua própria pasta, depois de o torrent estar arrumado. O torrent fica inteiro no seu cliente e continua a ser partilhado.
 
 ## Palavras-passe
 

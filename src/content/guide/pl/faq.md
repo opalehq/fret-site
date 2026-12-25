@@ -1,7 +1,7 @@
 ---
 title: Pytania i rozwiązywanie problemów
 description: Odpowiedzi na częste pytania oraz co zrobić, gdy paczka nie wyjeżdża lub nie dociera.
-order: 9
+order: 10
 ---
 
 ## Ogólne
@@ -14,9 +14,13 @@ Tak. Fret to wolne oprogramowanie z otwartym kodem, na licencji AGPL-3.0. Nie ma
 
 Nie. Bez niej Fret korzysta z kont premium, trybu darmowego hostingów lub linku bezpośredniego. Z AllDebrid lub Real-Debrid otwiera dodatkowo wszystkie hostingi z subskrypcji.
 
-### Czy Fret obsługuje torrenty lub captcha?
+### Czy Fret obsługuje torrenty i usenet?
 
-Nie. Fret służy do pobierania bezpośredniego: torrenty i linki magnet nie są planowane, a captcha nie są rozwiązywane. Hosting, który jej wymaga, jak Rapidgator w trybie darmowym, idzie przez konto lub spedytora.
+Tak, z klientem, z którego już Państwo korzystają: qBittorrent lub Transmission dla torrentów, SABnzbd lub NZBGet dla usenetu. Fret powierza mu pobieranie, śledzi je i odkłada wynik. Torrenty mogą też przewozić AllDebrid i Real-Debrid. Patrz [Torrenty i usenet](/pl/guide/torrents-usenet).
+
+### Czy Fret rozwiązuje captcha?
+
+Nie. Hosting, który jej wymaga, jak Rapidgator w trybie darmowym, idzie przez konto lub spedytora.
 
 ### Czy może z niego korzystać kilka osób?
 
@@ -42,6 +46,7 @@ Fret rozpoznaje każdy problem i sam działa, gdy może. Proszę otworzyć paczk
 | **Wstrzymana na rampie**, hasło | Link jest chroniony. | Usunąć paczkę i wysłać link ponownie z właściwym hasłem. |
 | **Wstrzymana na rampie**, tylko dla subskrybentów | Plik wymaga konta premium. | Dodać konto lub spedytora, potem **Zwolnij**. |
 | **Wstrzymana na rampie**, klucz odrzucony lub limit | Konto zostało odrzucone. | Fret już próbował innych tras. Poprawić konto w **Przewoźnicy**, potem **Zwolnij**. |
+| **Wstrzymana na rampie**, pliki klienta niewidoczne | Fret nie ma dostępu do folderu, do którego pobiera klient. | Proszę dodać ten folder w części **Odpowiadające sobie foldery**, na karcie klienta w **Przewoźnicy**, a potem **Zwolnij**. |
 | **Uszkodzona paczka** | Rozmiar nie zgadza się po dotarciu. | **Odeślij na rampę** pobiera ją ponownie, od początku. |
 | **Już w magazynie** | Plik już istnieje. | Nic nie zostało nadpisane. Aby pobrać go ponownie, usunąć stary plik lub zmienić jego nazwę, potem **Odeślij na rampę**. |
 

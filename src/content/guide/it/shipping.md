@@ -10,11 +10,13 @@ Una **spedizione** raggruppa link che viaggiano insieme: stessa cartella, stessa
 
 Incolli i Suoi link in **Link da spedire**. Il campo accetta qualsiasi testo:
 
-- ogni link `http` o `https` diventa un pacco, nell’ordine del testo;
+- ogni link `http` o `https`, e ogni magnet, diventa un pacco, nell’ordine del testo;
 - un link incollato due volte conta una volta sola;
 - il resto (parole, altri tipi di link) viene ignorato, e Fret dice quanti frammenti ha scartato.
 
 Una spedizione può contenere fino a 1000 link.
+
+Per aggiungere un torrent o un download usenet da un file, faccia clic su **Aggiungi un .torrent o un .nzb**, o lo trascini sulla pagina. Vedi [Torrent e usenet](/it/guide/torrents-usenet).
 
 ## Il controllo prima della partenza
 

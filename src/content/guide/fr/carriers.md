@@ -11,6 +11,8 @@ Fret va chercher vos fichiers auprès de deux sortes de services :
 
 Tout autre lien `http` ou `https` est téléchargé tel quel, comme **lien direct**. L'écran **Transporteurs** les montre tous, avec l'état de vos comptes.
 
+Les torrents et usenet passent par **votre propre client**, comme qBittorrent ou SABnzbd : voir [Torrents et usenet](/fr/guide/torrents-usenet).
+
 ## Comment Fret choisit la route
 
 Quand un colis part, Fret essaie dans cet ordre :

@@ -77,5 +77,6 @@ Fret запускается и сам перезапускается вмест�
 - [Отправка файлов](/ru/guide/shipping): всё, что позволяет новое отправление, включая приоритеты и ссылки на папки.
 - [Перевозчики и аккаунты](/ru/guide/carriers): как Fret выбирает лучший маршрут для каждого файла.
 - [Отправка из браузера](/ru/guide/browser): отправка одним щелчком с сайта.
+- [Торренты и usenet](/ru/guide/torrents-usenet): подключить qBittorrent, Transmission, SABnzbd или NZBGet.
 
 <div class="more"><b>Подробнее</b><p>Техническая документация (на английском), с подробностями и расширенными настройками: <a href="https://opalehq.github.io/fret/guide/installation/">Подробная установка</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Конфигурация</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">Служба systemd</a></p></div>

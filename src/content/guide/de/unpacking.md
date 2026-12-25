@@ -1,7 +1,7 @@
 ---
 title: Auspacken
 description: Archive, die sich von selbst öffnen, Passwörter, und was zu tun ist, wenn es scheitert.
-order: 6
+order: 7
 ---
 
 Ist ein zugestelltes Paket ein Archiv, **packt** Fret es im selben Ordner **aus**, sobald alle seine Teile angekommen sind. Das Paket wandert dann in die Liste **Ausgepackt** der Rampe.
@@ -15,6 +15,8 @@ Ist ein zugestelltes Paket ein Archiv, **packt** Fret es im selben Ordner **aus*
 | 7z | `name.7z`, oder in Teilen `name.7z.001`, `name.7z.002`… | Ja |
 
 Ein Archiv in mehreren Teilen wird einmal ausgepackt, ab dem ersten Teil, wenn **alle** seine Teile zugestellt sind. Es wird zuerst außer Sichtweite in einem versteckten Ordner geöffnet und dann auf einmal abgelegt: Sie sehen nie eine halb entpackte Datei.
+
+Auch die Archive **in einem Torrent** werden ausgepackt, jedes in seinem eigenen Ordner, sobald der Torrent eingelagert ist. Der Torrent bleibt in Ihrem Client vollständig und wird weiter geteilt.
 
 ## Passwörter
 

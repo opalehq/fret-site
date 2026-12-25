@@ -1,6 +1,6 @@
 ---
-// The features page: five close-ups (new shipment, in transit, unpacking,
-// warehouse, automate) with the real screens of the app, then the rest, and a
+// The features page: six close-ups (new shipment, in transit, torrents
+// and usenet, unpacking, warehouse, automate) with the real screens of the app, then the rest, and a
 // chapter bar. The screens of a language live in public/shots/<lang>/ (dark and
 // light); a language without its own screens shows the English ones.
 // Mockup: fonctions.html.
@@ -15,7 +15,7 @@ import '../styles/features.css';
 const lang = langOf(Astro.url.pathname);
 const text = t(lang).features;
 const shots = existsSync(join(process.cwd(), 'public/shots', lang)) ? lang : 'en';
-const ids = ['envoi', 'transit', 'deballage', 'entrepot', 'automatiser', 'aussi'];
+const ids = ['envoi', 'transit', 'torrents', 'deballage', 'entrepot', 'automatiser', 'aussi'];
 const chapters = ids.map((id, i) => ({ href: `#${id}`, label: text.chapters[i] }));
 const two = ([a, b]: string[]) => `${a} <span>${b}</span>`;
 const U = text.unpacking;
@@ -25,14 +25,14 @@ const gb = (n: number) => new Intl.NumberFormat(LOCALES[lang], { style: 'unit', 
 <Layout title={text.title} description={text.description} chapters={chapters}>
   <PageHead title={two(text.h1)} lead={text.lead} />
   <main class="fx">
-    {[['envoi', text.shipment, 'new-shipment', false], ['transit', text.transit, 'parcel', true]].map(([id, c, shot, rev]: any) => (
+    {[['envoi', text.shipment, 'new-shipment', false], ['transit', text.transit, 'parcel', true], ['torrents', text.torrents, 'client', false]].map(([id, c, shot, rev]: any) => (
       <section class:list={['wrap fx-ch', { 'fx-rev': rev }]} id={id}>
         <div class="fx-txt"><h2 set:html={two(c.h2)} /><p>{c.p}</p><ul class="fx-pts">{c.points.map(([b, s]: string[]) => <li><b>{b}</b><span>{s}</span></li>)}</ul></div>
         <figure class="fx-shot"><img class="sd" src={`/shots/${shots}/${shot}-dark.png`} alt={c.alt} width="1440" height="900" loading="lazy" decoding="async" /><img class="sl" src={`/shots/${shots}/${shot}-light.png`} alt={c.alt} width="1440" height="900" loading="lazy" decoding="async" /></figure>
       </section>
     ))}
 
-    <section class="wrap fx-ch" id="deballage">
+    <section class="wrap fx-ch fx-rev" id="deballage">
       <div class="fx-txt"><h2 set:html={two(U.h2)} /><p>{U.p}</p><ul class="fx-pts">{U.points.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ul></div>
       <div class="fx-card" role="img" aria-label={U.aria}>
         <div class="fx-k">{U.arrived}</div>
@@ -48,12 +48,12 @@ const gb = (n: number) => new Intl.NumberFormat(LOCALES[lang], { style: 'unit', 
       </div>
     </section>
 
-    <section class="wrap fx-ch fx-rev" id="entrepot">
+    <section class="wrap fx-ch" id="entrepot">
       <div class="fx-txt"><h2 set:html={two(text.warehouse.h2)} /><p>{text.warehouse.p}</p><ul class="fx-pts">{text.warehouse.points.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ul></div>
       <figure class="fx-shot"><img class="sd" src={`/shots/${shots}/warehouse-dark.png`} alt={text.warehouse.alt} width="1440" height="900" loading="lazy" decoding="async" /><img class="sl" src={`/shots/${shots}/warehouse-light.png`} alt={text.warehouse.alt} width="1440" height="900" loading="lazy" decoding="async" /></figure>
     </section>
 
-    <section class="wrap fx-ch" id="automatiser">
+    <section class="wrap fx-ch fx-rev" id="automatiser">
       <div class="fx-txt"><h2 set:html={two(text.automate.h2)} /><p>{text.automate.p}</p><ul class="fx-pts">{text.automate.points.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ul></div>
       <div class="fx-term" role="img" aria-label={text.automate.aria}><div class="fx-tb"><i></i><i></i><i></i></div><pre><span class="p">$</span> fret add -name "Ubuntu 24.04" https://example.com/ubuntu.iso
 <span class="p">$</span> fret status

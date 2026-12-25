@@ -1,7 +1,7 @@
 ---
 title: Preguntas y solución de problemas
 description: Respuestas a las preguntas frecuentes, y qué hacer cuando un paquete no sale o no llega.
-order: 9
+order: 10
 ---
 
 ## General
@@ -14,9 +14,13 @@ Sí. Fret es software libre, su código es abierto, bajo la licencia AGPL-3.0. N
 
 No. Sin él, Fret pasa por sus cuentas premium, el modo gratuito de los alojamientos o el enlace directo. Con AllDebrid o Real-Debrid, abre además todos los alojamientos de su suscripción.
 
-### ¿Fret gestiona torrents o captchas?
+### ¿Fret gestiona torrents y usenet?
 
-No. Fret se dedica a las descargas directas: los torrents y los enlaces magnet no están previstos, y no resuelve captchas. Un alojamiento que pide uno, como Rapidgator en modo gratuito, pasa por una cuenta o un transitario.
+Sí, con el cliente que ya utiliza: qBittorrent o Transmission para los torrents, SABnzbd o NZBGet para usenet. Fret le confía la descarga, la sigue y guarda el resultado. AllDebrid y Real-Debrid también pueden transportar torrents. Ver [Torrents y usenet](/es/guide/torrents-usenet).
+
+### ¿Fret resuelve captchas?
+
+No. Un alojamiento que pide uno, como Rapidgator en modo gratuito, pasa por una cuenta o un transitario.
 
 ### ¿Pueden usarlo varias personas?
 
@@ -42,6 +46,7 @@ Fret reconoce cada problema y actúa solo cuando puede. Abra el paquete: su **mo
 | **Retenido en el muelle**, contraseña | El enlace está protegido. | Elimine el paquete y envíe de nuevo el enlace con la contraseña correcta. |
 | **Retenido en el muelle**, solo suscriptores | El archivo necesita una cuenta premium. | Añada una cuenta o un transitario, y luego **Liberar**. |
 | **Retenido en el muelle**, clave rechazada o cuota | Su cuenta ha sido rechazada. | Fret ya ha probado las otras rutas. Corrija la cuenta en **Transportistas**, y luego **Liberar**. |
+| **Retenido en el muelle**, archivos del cliente no visibles | Fret no tiene acceso a la carpeta donde descarga el cliente. | Añada esa carpeta en **Correspondencia de carpetas**, en la ficha del cliente en **Transportistas**, y luego **Liberar**. |
 | **Paquete dañado** | El tamaño no coincide a la llegada. | **Devolver al muelle** lo descarga de nuevo, desde el principio. |
 | **Ya en el almacén** | El archivo ya existe. | No se ha sobrescrito nada. Para descargarlo de nuevo, elimine o cambie el nombre del antiguo, y luego **Devolver al muelle**. |
 

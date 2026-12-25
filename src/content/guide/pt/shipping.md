@@ -10,11 +10,13 @@ Um **envio** agrupa ligações que viajam juntas: a mesma pasta, a mesma priorid
 
 Cole as suas ligações em **Ligações a enviar**. O campo aceita qualquer texto:
 
-- cada ligação `http` ou `https` torna-se uma encomenda, pela ordem do texto;
+- cada ligação `http` ou `https`, e cada magnet, torna-se uma encomenda, pela ordem do texto;
 - uma ligação colada duas vezes só conta uma vez;
 - o resto (palavras, outros tipos de ligações) é ignorado, e o Fret indica quantos fragmentos deixou de fora.
 
 Um envio pode ter até 1000 ligações.
+
+Para adicionar um torrent ou uma transferência de usenet a partir de um ficheiro, clique em **Adicionar um .torrent ou .nzb**, ou largue-o na página. Ver [Torrents e usenet](/pt/guide/torrents-usenet).
 
 ## A verificação antes da partida
 

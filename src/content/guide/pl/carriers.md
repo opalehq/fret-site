@@ -11,6 +11,8 @@ Fret odbiera pliki z dwóch rodzajów usług:
 
 Każdy inny link `http` lub `https` jest pobierany bez zmian, jako **link bezpośredni**. Ekran **Przewoźnicy** pokazuje je wszystkie, ze stanem Państwa kont.
 
+Torrenty i usenet idą przez **Państwa własnego klienta**, na przykład qBittorrent lub SABnzbd: patrz [Torrenty i usenet](/pl/guide/torrents-usenet).
+
 ## Jak Fret wybiera trasę
 
 Gdy paczka wyrusza, Fret próbuje w tej kolejności:

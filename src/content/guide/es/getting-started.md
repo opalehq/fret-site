@@ -77,5 +77,6 @@ Cuando todos los paquetes de un envío se han entregado, el envío deja el muell
 - [Enviar archivos](/es/guide/shipping): todo lo que permite un nuevo envío, prioridades y enlaces de carpeta incluidos.
 - [Transportistas y cuentas](/es/guide/carriers): cómo elige Fret la mejor ruta para cada archivo.
 - [Enviar desde el navegador](/es/guide/browser): enviar con un clic desde un sitio web.
+- [Torrents y usenet](/es/guide/torrents-usenet): conectar qBittorrent, Transmission, SABnzbd o NZBGet.
 
 <div class="more"><b>Para ir más lejos</b><p>La documentación técnica (en inglés), para los detalles y los ajustes avanzados: <a href="https://opalehq.github.io/fret/guide/installation/">Instalación detallada</a> · <a href="https://opalehq.github.io/fret/operate/configuration/">Configuración</a> · <a href="https://opalehq.github.io/fret/guide/installation/#as-a-systemd-service">Servicio systemd</a></p></div>

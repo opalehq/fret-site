@@ -10,11 +10,13 @@ Un **envoi** regroupe des liens qui voyagent ensemble : même dossier, même pri
 
 Collez vos liens dans **Liens à expédier**. Le champ accepte n'importe quel texte :
 
-- chaque lien `http` ou `https` devient un colis, dans l'ordre du texte ;
+- chaque lien `http` ou `https`, et chaque magnet, devient un colis, dans l'ordre du texte ;
 - un lien collé deux fois ne compte qu'une fois ;
 - le reste (des mots, d'autres sortes de liens) est ignoré, et Fret indique combien de fragments il a écartés.
 
 Un envoi peut contenir jusqu'à 1 000 liens.
+
+Pour ajouter un torrent ou un téléchargement usenet à partir d'un fichier, cliquez sur **Ajouter un .torrent ou un .nzb**, ou déposez-le sur la page. Voir [Torrents et usenet](/fr/guide/torrents-usenet).
 
 ## La vérification avant le départ
 

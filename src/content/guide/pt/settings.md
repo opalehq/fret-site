@@ -1,7 +1,7 @@
 ---
 title: Definições
 description: Todas as definições do Fret em palavras simples. Tudo se aplica sem reiniciar.
-order: 8
+order: 9
 ---
 
 Abra as definições com a roda dentada, no canto superior direito. Tudo o que mudar aplica-se **sem reiniciar o Fret**. Se uma secção tiver um botão para guardar, clique nele.
@@ -17,6 +17,7 @@ O **gabarito** é a velocidade máxima de todo o cais, repartida entre as transf
 - **Portas do cais**: quantas encomendas viajam ao mesmo tempo, de 1 a 12. Predefinição: 3.
 - **Segmentos por encomenda**: em quantos pedaços um ficheiro grande é transferido ao mesmo tempo, de 1 a 16. Predefinição: 4. Alguns serviços aceitam menos: o Fret continua com as ligações que eles aceitam.
 - **Cais aberto**: desativado, nada parte, e as encomendas em trânsito voltam ao cais mantendo o que receberam.
+- **Torrents confiados ao**: o seu transitário ou o seu cliente de torrents, quando ambos estão ligados. Cada envio pode escolher outro. Ver [Torrents e usenet](/pt/guide/torrents-usenet).
 
 ## Horário do cais
 

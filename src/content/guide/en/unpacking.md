@@ -1,7 +1,7 @@
 ---
 title: Unpacking
 description: Archives opened on their own, passwords, and what to do when it fails.
-order: 6
+order: 7
 ---
 
 When a delivered parcel is an archive, Fret **unpacks** it in the same folder, as soon as all its volumes have arrived. The parcel then moves to the **Unpacked** list of the dock.
@@ -15,6 +15,8 @@ When a delivered parcel is an archive, Fret **unpacks** it in the same folder, a
 | 7z | `name.7z`, or in volumes `name.7z.001`, `name.7z.002`… | Yes |
 
 An archive in several volumes is unpacked once, from the first one, when **all** its volumes are delivered. It is first opened out of sight, in a hidden folder, then laid down at once: you never see a half-extracted file.
+
+The archives **inside a torrent** are unpacked too, each in its own folder, once the torrent is stored. The torrent stays whole in your client and goes on sharing.
 
 ## Passwords
 

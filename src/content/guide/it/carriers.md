@@ -11,6 +11,8 @@ Fret va a prendere i Suoi file presso due tipi di servizi:
 
 Qualsiasi altro link `http` o `https` viene scaricato così com’è, come **link diretto**. La schermata **Vettori** li mostra tutti, con lo stato dei Suoi account.
 
+I torrent e usenet passano dal **Suo client**, come qBittorrent o SABnzbd: vedi [Torrent e usenet](/it/guide/torrents-usenet).
+
 ## Come Fret sceglie il percorso
 
 Quando un pacco parte, Fret prova in questo ordine:
