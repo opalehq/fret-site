@@ -1,18 +1,21 @@
 // Takes the screenshots of the app shown on the Features page, in every language
-// of the site, dark and light: public/shots/<lang>/{new-shipment,parcel,warehouse}-{dark,light}.png.
+// of the site, dark and light: public/shots/<lang>/{new-shipment,parcel,client,warehouse}-{dark,light}.png.
 //
 //   node scripts/app-shots.mjs --fret ~/Documents/dev/Opale/fret [--langs fr,de] [--only new-shipment] [--chrome <path>]
 //
 // It needs a built Fret (make build in the Fret repository: bin/fret) and Google Chrome.
 // It sets up a demo scene, then removes everything it created:
 //  - a file server on :8099 that sends zeros on demand (nothing is stored on its side);
+//  - a stand-in for Transmission on :8098, with a list of torrents and no file behind them;
 //  - Fret on :8090, without a password, with its data and downloads in a temporary folder;
 //  - a headless Chrome on :9334, driven over the DevTools protocol, the language and the
 //    theme of the app set in localStorage (fret.lang, fret.theme).
-// Fret really writes what it downloads: the scene writes about 3 GB in the temporary folder,
-// deleted at the end. The script stops if the disk has less than 8 GB free.
+// Fret really writes what it downloads: the parcel and the warehouse write about 3 GB in the
+// temporary folder, deleted at the end, and stop if the disk has less than 8 GB free. The other
+// screens (--only new-shipment,client) write nothing.
 
 import { spawn, execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { mkdtempSync, mkdirSync, rmSync, statfsSync, existsSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
@@ -22,16 +25,19 @@ const args = Object.fromEntries(
   process.argv.slice(2).reduce((out, a, i, all) => (a.startsWith('--') ? [...out, [a.slice(2), all[i + 1]]] : out), []),
 );
 if (!args.fret) {
-  console.error('Usage: node scripts/app-shots.mjs --fret <Fret repository> [--langs fr,de] [--only parcel,warehouse,new-shipment] [--chrome <path>]');
+  console.error('Usage: node scripts/app-shots.mjs --fret <Fret repository> [--langs fr,de] [--only parcel,warehouse,new-shipment,client] [--chrome <path>]');
   process.exit(1);
 }
 const FRET = resolve(args.fret.replace(/^~/, process.env.HOME), 'bin/fret');
 const CHROME = args.chrome || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const LANGS = (args.langs || 'en,fr,de,es,it,pl,pt,ru').split(',');
-const ONLY = (args.only || 'parcel,warehouse,new-shipment').split(',');
+const ONLY = (args.only || 'parcel,warehouse,new-shipment,client').split(',');
+// Only these two screens need real downloads.
+const HEAVY = ONLY.includes('parcel') || ONLY.includes('warehouse');
 const OUT = resolve(import.meta.dirname, '../public/shots');
 const FILES = 'http://files.localhost:8099';
 const APP = 'http://127.0.0.1:8090';
+const CLIENT = 'http://127.0.0.1:8098';
 const MB = 1e6;
 const GB = 1e9;
 
@@ -69,12 +75,23 @@ const SHIPMENTS = [
   { key: 'album', dir: 'audio', files: ['live-01-opening.flac', 'live-02-harbour.flac', 'live-03-night-shift.flac', 'live-04-encore.flac'] },
 ];
 const ISOS = ['ubuntu-26.04-desktop-amd64.iso', 'debian-13.2.0-amd64-DVD-1.iso', 'archlinux-2026.11.01-x86_64.iso', 'linuxmint-23-cinnamon-64bit.iso', 'opensuse-tumbleweed-dvd-x86_64.iso'];
-const PASTED = (note) => [`${FILES}/fedora-workstation-43.iso`, `${FILES}/keynote-talk-01.mp4`, `${FILES}/missing-file.zip`, note].join('\n');
+// The torrents of the stand-in client: those Fret adds appear once it has asked for them.
+const HASH = (n) => createHash('sha1').update(`torrent ${n}`).digest('hex');
+const MAGNET = (n, name) => `magnet:?xt=urn:btih:${HASH(n)}&dn=${encodeURIComponent(name)}`;
+const TORRENTS = [
+  { n: 1, name: 'debian-13.2.0-amd64-DVD-1.iso', size: 3.9 * GB, done: 0.62, down: 8.4 * MB, up: 0.6 * MB, byFret: true },
+  { n: 2, name: 'opensuse-tumbleweed-dvd-x86_64.iso', size: 4.4 * GB, done: 0.27, down: 5.1 * MB, up: 0.2 * MB, byFret: true },
+  { n: 3, name: 'archlinux-2026.11.01-x86_64.iso', size: 1.2 * GB, done: 1, down: 0, up: 1.3 * MB, ratio: 3.42 },
+  { n: 4, name: 'linuxmint-23-cinnamon-64bit.iso', size: 2.9 * GB, done: 1, down: 0, up: 0.8 * MB, ratio: 1.87 },
+  { n: 5, name: 'Sintel.2010.2160p.mkv', size: 4.2 * GB, done: 0.4, down: 0, up: 0, stopped: true },
+];
+const PASTED = (note) => [`${FILES}/fedora-workstation-43.iso`, MAGNET(6, 'ubuntu-26.04-live-server-amd64.iso'), `${FILES}/keynote-talk-01.mp4`, `${FILES}/missing-file.zip`, note].join('\n');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const children = [];
 const temp = mkdtempSync(join(tmpdir(), 'fret-shots-'));
 let files;
+let client;
 
 // Stops Fret and Chrome, waits until they have exited (Fret may still be writing), then
 // deletes the temporary folder and its downloads.
@@ -90,11 +107,14 @@ async function stopAll() {
   );
   files?.closeAllConnections();
   files?.close();
+  client?.closeAllConnections();
+  client?.close();
   rmSync(temp, { recursive: true, force: true, maxRetries: 5, retryDelay: 500 });
 }
 process.on('SIGINT', () => cleanup().then(() => process.exit(130)));
 
 function checkDisk() {
+  if (!HEAVY) return;
   const s = statfsSync(temp);
   const free = s.bavail * s.bsize;
   if (free < 8 * GB) throw new Error(`only ${(free / GB).toFixed(1)} GB free on the disk, stopping`);
@@ -132,6 +152,38 @@ function serveFiles() {
     pump();
   });
   return new Promise((r) => server.listen(8099, '127.0.0.1', () => r(server)));
+}
+
+// What Fret asks Transmission for, over a list that never changes.
+function serveClient() {
+  const present = new Set(TORRENTS.filter((t) => !t.byFret).map((t) => t.n));
+  const now = Math.floor(Date.now() / 1000);
+  const torrent = (t) => {
+    const size = Math.round(t.size);
+    const received = Math.round(size * t.done);
+    return {
+      hashString: HASH(t.n), name: t.name, status: t.stopped ? 0 : t.done === 1 ? 6 : 4, error: 0, errorString: '', metadataPercentComplete: 1,
+      sizeWhenDone: size, leftUntilDone: size - received, uploadedEver: Math.round(received * (t.ratio ?? 0.08)), uploadRatio: t.ratio ?? 0.08,
+      rateDownload: t.down, rateUpload: t.up, downloadDir: '/downloads', addedDate: now - t.n * 5400, magnetLink: MAGNET(t.n, t.name),
+      files: [{ name: t.name, length: size, bytesCompleted: received }], fileStats: [{ wanted: true, priority: 0 }], trackerStats: [], peers: [],
+    };
+  };
+  const answer = ({ method, arguments: a = {} }) => {
+    if (method === 'session-get') return { version: '4.1.5', 'rpc-version': 18 };
+    if (method === 'torrent-get') return { torrents: TORRENTS.filter((t) => present.has(t.n) && (!a.ids || a.ids.includes(HASH(t.n)))).map(torrent) };
+    if (method === 'torrent-add') {
+      const t = TORRENTS.find((x) => a.filename?.includes(HASH(x.n)));
+      present.add(t.n);
+      return { 'torrent-added': torrent(t) };
+    }
+    return {};
+  };
+  const server = createServer(async (req, res) => {
+    let body = '';
+    for await (const chunk of req) body += chunk;
+    res.writeHead(200, { 'Content-Type': 'application/json' }).end(JSON.stringify({ result: 'success', arguments: answer(JSON.parse(body)) }));
+  });
+  return new Promise((r) => server.listen(8098, '127.0.0.1', () => r(server)));
 }
 
 async function api(method, path, body) {
@@ -221,46 +273,56 @@ async function main() {
   }, 2000);
   guard.unref();
   files = await serveFiles();
+  client = await serveClient();
 
   // Fret, in English on the server side, with its own data.
   const fret = spawn(FRET, ['serve', '-auth', 'none', '-addr', '127.0.0.1:8090', '-collect-addr', 'off', '-data-dir', join(temp, 'data'), '-download-dir', join(temp, 'downloads'), '-log-level', 'warn'], { stdio: 'inherit' });
   children.push(fret);
   await waitFor('Fret', () => fetch(`${APP}/api/v1/health`).then((r) => r.ok, () => false), 20_000);
 
-  // Two shipments delivered then stored, at full speed.
   console.log('Setting up the scene…');
-  await api('PUT', '/settings/queue', { open: true, slots: 4, speedLimit: 0, segments: 4, storeAfter: 24 });
   const stored = {};
-  for (const s of SHIPMENTS) {
-    const p = await api('POST', '/packages', { name: DATA.en[s.key], dir: s.dir, links: s.files.map((f) => `${FILES}/${f}`) });
-    stored[s.key] = p.id;
-  }
-  await waitFor('the deliveries', async () => {
-    const q = await api('GET', '/queue');
-    const ids = Object.values(stored);
-    return q.packages.filter((p) => ids.includes(p.id)).every((p) => p.files.every((f) => f.status === 'finished'));
-  });
-  for (const id of Object.values(stored)) await api('POST', `/packages/${id}/store`);
+  let isos;
+  let parcelId;
+  if (HEAVY) {
+    // Two shipments delivered then stored, at full speed.
+    await api('PUT', '/settings/queue', { open: true, slots: 4, speedLimit: 0, segments: 4, storeAfter: 24 });
+    for (const s of SHIPMENTS) {
+      const p = await api('POST', '/packages', { name: DATA.en[s.key], dir: s.dir, links: s.files.map((f) => `${FILES}/${f}`) });
+      stored[s.key] = p.id;
+    }
+    await waitFor('the deliveries', async () => {
+      const q = await api('GET', '/queue');
+      const ids = Object.values(stored);
+      return q.packages.filter((p) => ids.includes(p.id)).every((p) => p.files.every((f) => f.status === 'finished'));
+    });
+    for (const id of Object.values(stored)) await api('POST', `/packages/${id}/store`);
 
-  // The Linux images in transit: fast until the first one has a bit more than a tenth, then
-  // the gauge of the scene, 12 MB/s over 3 doors.
-  await api('PUT', '/settings/queue', { slots: 3, speedLimit: 0 });
-  const isos = await api('POST', '/packages', { name: DATA.en.isos, dir: 'isos', links: ISOS.map((f) => `${FILES}/${f}`) });
-  const parcel = () => api('GET', '/queue').then((q) => q.packages.find((p) => p.id === isos.id).files.find((f) => f.name === ISOS[0]));
-  await waitFor('the first image', async () => {
-    const f = await parcel();
-    return f && f.size > 0 && f.received >= f.size * 0.1;
-  });
-  await api('PUT', '/settings/queue', { speedLimit: 12 * MB });
-  await sleep(3000);
-  const parcelId = (await parcel()).id;
+    // The Linux images in transit: fast until the first one has a bit more than a tenth, then
+    // the gauge of the scene, 12 MB/s over 3 doors.
+    await api('PUT', '/settings/queue', { slots: 3, speedLimit: 0 });
+    isos = await api('POST', '/packages', { name: DATA.en.isos, dir: 'isos', links: ISOS.map((f) => `${FILES}/${f}`) });
+    const parcel = () => api('GET', '/queue').then((q) => q.packages.find((p) => p.id === isos.id).files.find((f) => f.name === ISOS[0]));
+    await waitFor('the first image', async () => {
+      const f = await parcel();
+      return f && f.size > 0 && f.received >= f.size * 0.1;
+    });
+    await api('PUT', '/settings/queue', { speedLimit: 12 * MB });
+    await sleep(3000);
+    parcelId = (await parcel()).id;
+  }
+
+  // The torrent client, with two downloads entrusted by Fret. Set after the shipments above.
+  const added = await api('POST', '/clients', { driver: 'transmission', url: CLIENT, mappings: [{ client: '/downloads', local: '/media/torrents' }] });
+  for (const t of TORRENTS.filter((x) => x.byFret)) await api('POST', '/packages', { name: t.name, dir: 'isos', links: [MAGNET(t.n, t.name)] });
+  await waitFor('the torrents', () => api('GET', `/clients/${added.id}/downloads`).then((d) => d.downloads.filter((x) => x.fileId).length === 2), 60_000);
 
   // Chrome, in English for its own texts.
   const chrome = spawn(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--remote-debugging-port=9334', `--user-data-dir=${join(temp, 'chrome')}`, 'about:blank'], { stdio: 'ignore', env: { ...process.env, LANG: 'en_US.UTF-8' } });
   children.push(chrome);
   await waitFor('Chrome', () => fetch('http://127.0.0.1:9334/json/version').then((r) => r.ok, () => false), 20_000);
   const rename = async (lang) => {
-    for (const [key, id] of [...Object.entries(stored), ['isos', isos.id]]) await api('PATCH', `/packages/${id}`, { name: DATA[lang][key] });
+    for (const [key, id] of [...Object.entries(stored), ...(isos ? [['isos', isos.id]] : [])]) await api('PATCH', `/packages/${id}`, { name: DATA[lang][key] });
   };
 
   // The parcel in transit first, in every language, while its progress barely moves.
@@ -278,6 +340,7 @@ async function main() {
     for (const theme of ['dark', 'light']) {
       checkDisk();
       if (ONLY.includes('warehouse')) await shoot(lang, theme, '/warehouse', 'warehouse');
+      if (ONLY.includes('client')) await shoot(lang, theme, `/clients/${added.id}`, 'client');
       if (ONLY.includes('new-shipment')) await shoot(lang, theme, '/shipments/new', 'new-shipment', async (tab) => {
         // Types the pasted text, then waits for the check of the links and the label.
         await tab.evaluate(`(() => { const t = document.querySelector('#links'); t.value = ${JSON.stringify(PASTED(DATA[lang].note))}; t.dispatchEvent(new Event('input', { bubbles: true })); t.blur(); return true; })()`);
